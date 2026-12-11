@@ -1,0 +1,5 @@
+Web haritası için uygulamayla birlikte sunulan kütüphaneler (CDN'den çekilmez; internetsiz çalışır):
+- maplibre-gl 6.16.0 (npm) — BSD-3-Clause, LICENSE-maplibre.txt. maplibre_gl 0.28.1'in denendiği sürüm.
+- pmtiles 4.5.0 (npm, dist/pmtiles.js) — BSD-3-Clause, © Protomaps LLC. PMTiles dosyasını tarayıcıda okur.
+- @mapbox/mapbox-gl-rtl-text 0.3.0 (npm) — BSD-2-Clause, LICENSE-rtl-text.md. Arapça harita yazılarının doğru birleşmesi ve sağdan sola dizilmesi.
+Yükseltirken: maplibre_gl paketinin CHANGELOG'unda belirtilen maplibre-gl sürümünü alın.

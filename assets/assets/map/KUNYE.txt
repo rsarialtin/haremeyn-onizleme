@@ -1,0 +1,6 @@
+Harita verisi: © OpenStreetMap katkıcıları, ODbL (https://www.openstreetmap.org/copyright)
+Karo üretimi: Protomaps günlük derlemesi 20261211.pmtiles
+Stil: @protomaps/basemaps 5.7.2 (BSD-3); renkler Haremeyn Rehberi görsel diline uyarlandı
+Glifler ve simgeler: protomaps/basemaps-assets (Noto Sans, OFL)
+Araç: go-pmtiles v1.31.2 · Kutu: 39.50,24.36,39.75,24.58 · En büyük yakınlaştırma: 15
+Üretim: 2026-12-11T20:02Z
