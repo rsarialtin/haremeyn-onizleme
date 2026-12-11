@@ -58,5 +58,20 @@
   <script src="maplibre/pmtiles.js"></script>
   <script src="harita.js"></script>
   <script src="flutter_bootstrap.js" async></script>
+  <!-- Çevrimdışı önbellek: bir kez açılan uygulama internetsiz de çalışır (web/sw.js). -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js');
+        // İlk açılışta yüklenenleri de internetsiz kullanım için sakla.
+        navigator.serviceWorker.ready.then((r) => {
+          const gonder = (adresler) => r.active && adresler.length && r.active.postMessage({ tur: 'sakla', adresler });
+          // Yavaş ağda büyük dosyalar (çizim motoru) geç biter: biten her dosyayı bildir.
+          new PerformanceObserver((l) => gonder(l.getEntries().map((e) => e.name)))
+            .observe({ type: 'resource', buffered: true });
+        });
+      });
+    }
+  </script>
 </body>
 </html>
