@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta name="robots" content="noindex">
+  <meta name="robots" content="noindex, nofollow">
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
@@ -61,8 +61,34 @@
   <!-- Çevrimdışı önbellek: bir kez açılan uygulama internetsiz de çalışır (web/sw.js). -->
   <script>
     if ('serviceWorker' in navigator) {
+      // T10: yeni sürüm kurulup denetimi aldığında (sayfa zaten bir sürümle
+      // açıksa) altta küçük bir "Yeni sürüm hazır" şeridi çıkar; dokununca yenilenir.
+      const ilkDenetim = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!ilkDenetim || document.getElementById('yeni-surum')) return;
+        // Dil: uygulamada seçilen, yoksa tarayıcının dili (uygulamayla aynı kural).
+        let dil = (navigator.language || 'en').slice(0, 2);
+        try { dil = JSON.parse(localStorage.getItem('flutter.locale')) || dil; } catch (_) {}
+        const yazi = { tr: 'Yeni sürüm hazır. Yenilemek için dokunun.',
+          en: 'A new version is ready. Tap to reload.',
+          ar: 'إصدار جديد جاهز. المس لإعادة التحميل.' }[dil] || 'A new version is ready. Tap to reload.';
+        const d = document.createElement('button');
+        d.id = 'yeni-surum';
+        d.type = 'button';
+        d.textContent = yazi;
+        d.dir = dil === 'ar' ? 'rtl' : 'ltr';
+        d.style.cssText = 'position:fixed;left:12px;right:12px;bottom:88px;z-index:9999;' +
+          'min-height:56px;padding:12px 16px;border:0;border-radius:12px;' +
+          'background:#1D5B4B;color:#FFFDF8;font:17px/1.4 system-ui,sans-serif;' +
+          'box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer';
+        d.addEventListener('click', () => location.reload());
+        document.body.appendChild(d);
+      });
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('sw.js');
+        navigator.serviceWorker.register('sw.js').then((r) => {
+          // T10: uzun açık kalan sayfa da yeni sürümü yarım saatte bir yoklar.
+          setInterval(() => r.update().catch(() => {}), 30 * 60 * 1000);
+        });
         // İlk açılışta yüklenenleri de internetsiz kullanım için sakla.
         navigator.serviceWorker.ready.then((r) => {
           const gonder = (adresler) => r.active && adresler.length && r.active.postMessage({ tur: 'sakla', adresler });
