@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>İzinde · Düzeltme önerileri</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; background: #f7f5f0; color: #1f2a24; }
+  header { background: #1f4d3a; color: #fff; padding: 12px 20px; display: flex; gap: 12px; align-items: center; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  main { max-width: 900px; margin: 0 auto; padding: 16px; }
+  button { font: inherit; padding: 6px 14px; border-radius: 8px; border: 1px solid #1f4d3a; background: #fff; color: #1f4d3a; cursor: pointer; }
+  button.primary { background: #1f4d3a; color: #fff; }
+  .card { background: #fff; border-radius: 12px; padding: 14px 16px; margin: 12px 0; box-shadow: 0 1px 3px #0001; }
+  .meta { color: #5b6660; font-size: 14px; }
+  .msg { white-space: pre-wrap; margin: 8px 0; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .status-new { border-left: 4px solid #c47f00; }
+  .status-done { border-left: 4px solid #2e7d4f; opacity: .75; }
+  .status-rejected { border-left: 4px solid #999; opacity: .6; }
+  textarea { width: 100%; font: inherit; min-height: 48px; box-sizing: border-box; }
+  #durum { margin: 12px 0; }
+  .filtre button[aria-pressed="true"] { background: #1f4d3a; color: #fff; }
+</style>
+</head>
+<body>
+<header><h1>İzinde · Düzeltme önerileri</h1><span id="kim"></span><button id="cik" hidden>Çıkış</button></header>
+<main>
+  <p id="durum">Yükleniyor…</p>
+  <div id="giris" hidden><button class="primary" id="gir">Google ile giriş</button>
+    <p class="meta">Yalnız editör listesindeki hesap önerileri görebilir.</p></div>
+  <div id="panel" hidden>
+    <div class="row filtre"><span>Göster:</span>
+      <button data-f="new" aria-pressed="true">Yeni</button>
+      <button data-f="done">İşlendi</button>
+      <button data-f="rejected">Reddedildi</button>
+      <button data-f="all">Hepsi</button></div>
+    <div id="liste"></div>
+  </div>
+</main>
+<script type="module">
+// Firebase web yapılandırması gizli değildir; güvenlik firebase/firestore.rules'tadır.
+const firebaseConfig = window.IZINDE_FIREBASE || {
+  apiKey: "AIzaSyDd1syDmhvhM0R6lCwnC0YxB2seVl3wr_c",
+  authDomain: "izinde-d9c51.firebaseapp.com",
+  projectId: "izinde-d9c51",
+  appId: "1:43787719125:web:b4f7b6517d3857ca81ad5c",
+};
+const V = "13.5.1";
+const { initializeApp } = await import(`https://www.gstatic.com/firebasejs/${V}/firebase-app.js`);
+const { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } =
+  await import(`https://www.gstatic.com/firebasejs/${V}/firebase-auth.js`);
+const { getFirestore, collection, query, orderBy, limit, onSnapshot, doc, updateDoc, deleteDoc, serverTimestamp, getDoc } =
+  await import(`https://www.gstatic.com/firebasejs/${V}/firebase-firestore.js`);
+
+const $ = (id) => document.getElementById(id);
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+let filtre = "new", kayitlar = [], dur = null;
+
+$("gir").onclick = () => signInWithPopup(auth, new GoogleAuthProvider()).catch((e) => { $("durum").textContent = "Giriş olmadı: " + e.code; });
+$("cik").onclick = () => signOut(auth);
+document.querySelectorAll(".filtre button").forEach((b) => b.onclick = () => {
+  filtre = b.dataset.f;
+  document.querySelectorAll(".filtre button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  ciz();
+});
+
+onAuthStateChanged(auth, async (u) => {
+  if (dur) { dur(); dur = null; }
+  $("cik").hidden = !u; $("kim").textContent = u ? u.displayName || "" : "";
+  if (!u) { $("durum").textContent = ""; $("giris").hidden = false; $("panel").hidden = true; return; }
+  $("giris").hidden = true;
+  const ed = await getDoc(doc(db, "editors", u.uid)).catch(() => null);
+  if (!ed || !ed.exists()) {
+    $("durum").textContent = "Bu hesap editör listesinde değil. Hesap kimliği (proje sahibine iletin): " + u.uid;
+    $("panel").hidden = true; return;
+  }
+  $("durum").textContent = ""; $("panel").hidden = false;
+  dur = onSnapshot(query(collection(db, "corrections"), orderBy("createdAt", "desc"), limit(500)), (s) => {
+    kayitlar = s.docs.map((d) => ({ id: d.id, ...d.data() }));
+    ciz();
+  }, (e) => { $("durum").textContent = "Okunamadı: " + e.code; });
+});
+
+function ciz() {
+  const liste = $("liste"); liste.replaceChildren();
+  const gorunen = kayitlar.filter((k) => filtre === "all" || (k.status || "new") === filtre);
+  if (!gorunen.length) { const p = document.createElement("p"); p.className = "meta"; p.textContent = "Kayıt yok."; liste.append(p); return; }
+  for (const k of gorunen) {
+    const st = k.status || "new";
+    const kart = document.createElement("div"); kart.className = "card status-" + st;
+    const m = document.createElement("div"); m.className = "meta";
+    const t = k.createdAt?.toDate ? k.createdAt.toDate().toLocaleString("tr-TR") : "";
+    m.textContent = [k.target, k.part, k.lang, k.app_version && "v" + k.app_version, t].filter(Boolean).join(" · ");
+    const msg = document.createElement("div"); msg.className = "msg"; msg.textContent = k.message || "";
+    kart.append(m, msg);
+    if (k.contact) { const c = document.createElement("div"); c.className = "meta"; c.textContent = "İletişim: " + k.contact; kart.append(c); }
+    const not = document.createElement("textarea"); not.placeholder = "Editör notu (ne yapıldı, hangi kaynak)"; not.value = k.note || "";
+    const row = document.createElement("div"); row.className = "row";
+    const btn = (ad, fn, cls) => { const b = document.createElement("button"); b.textContent = ad; if (cls) b.className = cls; b.onclick = fn; row.append(b); };
+    const yaz = (status) => updateDoc(doc(db, "corrections", k.id), { status, note: not.value, handledAt: serverTimestamp() })
+      .catch((e) => alert("Kaydedilemedi: " + e.code));
+    btn("İşlendi", () => yaz("done"), "primary");
+    btn("Reddet", () => yaz("rejected"));
+    if (st !== "new") btn("Yeniye al", () => yaz("new"));
+    btn("Sil", () => { if (confirm("Bu öneri kalıcı olarak silinsin mi?")) deleteDoc(doc(db, "corrections", k.id)); });
+    kart.append(not, row); liste.append(kart);
+  }
+}
+</script>
+</body>
+</html>
