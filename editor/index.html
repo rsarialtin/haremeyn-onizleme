@@ -21,6 +21,7 @@
   .status-rejected { border-left: 4px solid #999; opacity: .6; }
   textarea { width: 100%; font: inherit; min-height: 48px; box-sizing: border-box; }
   #durum { margin: 12px 0; }
+  #suresi[hidden] { display: none; }
   .filtre button[aria-pressed="true"] { background: #1f4d3a; color: #fff; }
 </style>
 </head>
@@ -36,6 +37,7 @@
       <button data-f="done">İşlendi</button>
       <button data-f="rejected">Reddedildi</button>
       <button data-f="all">Hepsi</button></div>
+    <p id="suresi" class="row" hidden></p>
     <div id="liste"></div>
   </div>
 </main>
@@ -51,7 +53,7 @@ const V = "13.5.1";
 const { initializeApp } = await import(`https://www.gstatic.com/firebasejs/${V}/firebase-app.js`);
 const { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } =
   await import(`https://www.gstatic.com/firebasejs/${V}/firebase-auth.js`);
-const { getFirestore, collection, query, orderBy, limit, onSnapshot, doc, updateDoc, deleteDoc, serverTimestamp, getDoc } =
+const { getFirestore, collection, query, where, getDocs, Timestamp, orderBy, limit, onSnapshot, doc, updateDoc, deleteDoc, serverTimestamp, getDoc } =
   await import(`https://www.gstatic.com/firebasejs/${V}/firebase-firestore.js`);
 
 const $ = (id) => document.getElementById(id);
@@ -79,11 +81,33 @@ onAuthStateChanged(auth, async (u) => {
     $("panel").hidden = true; return;
   }
   $("durum").textContent = ""; $("panel").hidden = false;
+  suresiDolanlar();
   dur = onSnapshot(query(collection(db, "corrections"), orderBy("createdAt", "desc"), limit(500)), (s) => {
     kayitlar = s.docs.map((d) => ({ id: d.id, ...d.data() }));
     ciz();
   }, (e) => { $("durum").textContent = "Okunamadı: " + e.code; });
 });
+
+// Gizlilik metnindeki söz: kayıtlar 1 yıl sonra silinir. Spark planında kendiliğinden
+// silme (TTL) olmadığı için panel açılışta süresi dolanları gösterir, editör siler.
+async function suresiDolanlar() {
+  const kutu = $("suresi"); kutu.hidden = true; kutu.replaceChildren();
+  const sinir = new Date(); sinir.setFullYear(sinir.getFullYear() - 1);
+  const eski = await getDocs(query(collection(db, "corrections"),
+    where("createdAt", "<", Timestamp.fromDate(sinir)), limit(500))).catch(() => null);
+  if (!eski || eski.empty) return;
+  const yazi = document.createElement("span");
+  yazi.textContent = `${eski.size} kaydın 1 yıllık saklama süresi doldu.`;
+  const b = document.createElement("button"); b.className = "primary"; b.textContent = "Süresi dolanları sil";
+  b.onclick = async () => {
+    if (!confirm(`${eski.size} kayıt kalıcı olarak silinsin mi?`)) return;
+    b.disabled = true;
+    try { await Promise.all(eski.docs.map((d) => deleteDoc(d.ref))); }
+    catch (e) { alert("Silinemedi: " + e.code); }
+    suresiDolanlar();
+  };
+  kutu.append(yazi, b); kutu.hidden = false;
+}
 
 function ciz() {
   const liste = $("liste"); liste.replaceChildren();
