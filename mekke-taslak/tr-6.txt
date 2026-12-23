@@ -1,0 +1,13 @@
+Aşağıda Mekke tarihini anlatan Türkçe metinler var. Tarih ve dil bakımından gözden geçir. Köşeli parantez satır kimliğidir. Yalnızca SORUNLU satırları yaz: kimlik | BİLGİ ya da DİL | sorun | önerdiğin düzeltme | emin olup olmadığın. Emin değilsen açıkça söyle, cilt ve sayfa uydurma. Sonunda tek satır genel görüş. Kısa tut: yalnız gerçekten yanlış ya da bozuk olanı yaz.
+
+[bugun] Suudi dönemi ve bugün (1343 h. / 1924 - bugün): Tek ana caddeli bir vadi şehrinden milyonluk bir şehre. Mescid üç büyük genişletme gördü; Mes'â mescidin içine alındı. Dağlar tünellerle geçildi, eski mahallelerin çoğu kalktı.
+[bugun.0] Nüfus 1930'larda yaklaşık 60.000 idi; 1974'te 367.000, 1992'de 966.000, 2004'te 1.691.000 oldu.
+[bugun.1] 1955-1976 genişletmesinde Mes'â mescide katıldı, alan yaklaşık 160.000 m² oldu. 1988-1993'te batı yanına Kral Fahd bölümü eklendi.
+[bugun.2] 2011'de başlayan üçüncü genişletmede kuzeye büyük bir yeni yapı eklendi. Toplam alan haberlerde yaklaşık 750.000 m² olarak geçer; rakamlar kaynaktan kaynağa değişir.
+[bugun.3] 1930'larda tek ana cadde Cervel'den Ma'lât'a uzanırdı. Çevre yolları ve tüneller dağların ardında yeni mahalleler açtı.
+[bugun.k] Mescidin ve büyük yapıların ana hatları OpenStreetMap'ten alındı; bakış yönü batıdandır. / Yapıların cepheleri sadeleştirildi.
+[H-kureys] Duvarsız mescid (605-638): Kâbe'nin çevresi evlerle sarılı küçük bir açıklıktı; duvar yoktu. Evlerin arasındaki geçitlerden girilirdi. Kâbe, Kureyş'in 605 dolaylarında yaptığı on sekiz zirâlık yapıydı.
+[H-omer] Hz. Ömer (17 h. / 638): Hz. Ömer yakındaki evleri satın alıp yıktırdı ve çevresine adam boyundan alçak bir duvar çektirdi. Mescidin ilk duvarı budur.
+[H-osman] Hz. Osman (26 h. / 646-47): Hz. Osman yeni evler satın alarak mescidi genişletti. İlk üstü örtülü gölgeliklerin (revak) onun zamanında yapıldığı nakledilir; Ezrakî ise İbnü'z-Zübeyr'e kadar mescidin damsız olduğunu yazar.
+[H-velid] İbnü'z-Zübeyr'den Velîd'e (65-91 h. / 684-710): Abdullah b. Zübeyr mescidi doğuya doğru genişletti. Velîd zamanında mermer sütunlar, tik (sâc) ağacından süslü bir çatı ve kemer aralarında mozaik yapıldı. Kâbe bu dönemde yirmi yedi zirâya yükseldi.
+[H-mansur] Mansûr (137-140 h. / 754-758): Halife Mansûr mescidi kuzeye ve batıya doğru yaklaşık iki katına çıkardı. Kuzeybatı köşesine bir minare yaptırdı. Güneyde vadi yatağı olduğu için o yana büyüyemedi.
