@@ -1,0 +1,3 @@
+Aşağıda Mekke tarihini anlatan Arapça metinler var. Fasih Arapça, imla ve bilgi bakımından gözden geçir. Köşeli parantez satır kimliğidir. Yalnızca SORUNLU satırları yaz: kimlik | DİL ya da BİLGİ | sorun | düzeltilmiş Arapça satır | emin olup olmadığın. Emin değilsen açıkça söyle. Sonunda tek satır genel görüş (Türkçe).
+
+[S-tuva-gusul] ماذا كان ابن عمر يفعل بذي طوى قبل دخول مكة؟ ['يذبح الهدي', 'يحلق رأسه', 'يبيت ثم يغتسل صباحًا', 'يقيم ثلاثة أيام'] doğru=يبيت ثم يغتسل صباحًا | البخاري 1573: كان يبيت بذي طوى ثم يصلي الصبح ويغتسل، ويحدّث أن النبي ﷺ كان يفعل ذلك.

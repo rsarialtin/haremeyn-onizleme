@@ -1,0 +1,39 @@
+Aşağıda Mekke tarihini anlatan Türkçe metinler var. Tarih ve dil bakımından gözden geçir. Köşeli parantez satır kimliğidir. Yalnızca SORUNLU satırları yaz: kimlik | BİLGİ ya da DİL | sorun | önerdiğin düzeltme | emin olup olmadığın. Emin değilsen açıkça söyle, cilt ve sayfa uydurma. Sonunda tek satır genel görüş.
+
+[ibrahim] Hz. İbrâhim'den Kusay'a (Milattan önceki çağlardan 5. yüzyıla): Ekin bitmeyen bir vadi. Hz. İbrâhim, Hz. Hâcer ile İsmâil'i buraya bıraktı; Zemzem çıktı, Kâbe yükseldi. Uzun süre vadide taş ev yapılmadı, insanlar çadırda ve dağ aralarında yaşadı.
+[ibrahim.0] (approx) Vadi, iki yanındaki dağlarla kendiliğinden sınırlıydı. Şehir yoktu; Kâbe’nin çevresi boştu.
+[ibrahim.1] (clear) Zemzem çıkınca Yemen asıllı Cürhüm kabilesi geldi ve Hz. Hâcer'in izniyle yerleşti. Sonra Mekke'ye Huzâa hâkim oldu.
+[ibrahim.2] (clear) Kâbe harçsız taştan örüldü: dokuz zirâ (yaklaşık 4,5 metre) yüksekliğinde, damsız, yer hizasında girişli.
+[ibrahim.3] (clear) Huzâa'nın reisi Amr b. Luhay, Mekke'ye putları getirdi; Hz. İbrâhim'in tevhid dini böylece bozuldu.
+[ibrahim.4] (approx) Kâbe’ye duyulan saygıdan dolayı yanına ev yapılmadığı, vadide çadırla konaklandığı nakledilir.
+[ibrahim.k] Dağların yeri ve yüksekliği ile vadinin yönü yükseklik verisinden alındı (SRTM). Vadinin boş olduğu ve Kâbe'nin burada yapıldığı Kur'an'da geçer. / İlk yapının biçimi ve çevredeki birkaç barınak tahmindir. Evlerin sayısı ve yeri tahmindir; Kâbe, mescid ve evler seçilsin diye araziye göre büyük çizildi.
+[kusay] Kusay ve Kureyş (5. yüzyıl - 610): Kusay dağınık Kureyş'i vadide topladı, yurtları paylaştırdı ve Dârünnedve'yi kurdu. Çadır yerini eve bıraktı; ilk evler Kâbe'ye benzemesin diye yuvarlak yapıldı.
+[kusay.0] (clear) Kusay vadiyi Kureyş kolları arasında bölüştürdü. Kâbe çevresindekilere Bitâh, dışarıda kalanlara Zevâhir Kureyşi dendi.
+[kusay.1] (clear) Kâbe'nin kuzeyine Dârünnedve yapıldı. Kureyş önemli işlerini burada görüşürdü; Kusay'ın oğulları dışında kırk yaşını doldurmayan giremezdi.
+[kusay.2] (clear) İnsanlar Kâbe'ye saygı için evlerini yuvarlak yapardı. Dört köşeli ilk evi Humeyd b. Züheyr yaptı.
+[kusay.3] (clear) 605 dolaylarında sel ve yangından zarar gören Kâbe'yi Kureyş yeniden yaptı: bir sıra taş, bir sıra ahşap; yükseklik on sekiz zirâ, kapı yerden yüksek. Hacerülesved'i yerine Hz. Peygamber koydu.
+[kusay.4] (approx) Muhammed Hamîdullah, 7. yüzyıl başında nüfusu yaklaşık 10.000 kişi olarak tahmin eder.
+[kusay.k] Dağların yeri ve yüksekliği ile vadinin yönü yükseklik verisinden alındı (SRTM). Kusay'ın halkı Kâbe çevresine yerleştirdiği ve Dârünnedve'yi yaptığı kaynaktadır. / Evlerin biçimi tahmindir. Evlerin sayısı ve yeri tahmindir; Kâbe, mescid ve evler seçilsin diye araziye göre büyük çizildi.
+[nubuvvet] Peygamberlik yılları (610-622 (hicretten önce)): İlk vahiy Hira'da geldi. Davet önce gizli, sonra açıktan sürdü; müslümanlar işkence ve kuşatma gördü. Akabe biatlarından sonra hicret başladı.
+[nubuvvet.0] (clear) Mescidin duvarı yoktu. Kâbe'nin çevresini evler sarıyordu; evlerin arasındaki aralıklar kapı yerine geçiyordu.
+[nubuvvet.1] (clear) İlk vahiy, Hira mağarasında Alak sûresinin ilk âyetleriyle geldi.
+[nubuvvet.2] (clear) Safâ yakınındaki Erkam b. Ebü'l-Erkam'ın evi (Dârülerkam) ilk müslümanların toplanma yeri oldu. Ev bugün yoktur.
+[nubuvvet.3] (clear) Kureyş, Hâşimoğulları'yla alışverişi ve evliliği yasakladı; müslümanlar Ebû Tâlib mahallesinde yaklaşık üç yıl kuşatma altında kaldı.
+[nubuvvet.4] (clear) Medineliler, Mina yakınındaki Akabe'de biat etti. Ardından müslümanlar kafile kafile hicret etti.
+[nubuvvet.k] Dağların yeri ve yüksekliği ile vadinin yönü yükseklik verisinden alındı (SRTM). Kâbe'nin çevresinde duvar olmadığı Ezrakî'de geçer. / Yuvarlak evler rivayete dayanır. Evlerin sayısı ve yeri tahmindir; Kâbe, mescid ve evler seçilsin diye araziye göre büyük çizildi.
+[fetih] Fetih ve dört halife (8-40 h. / 630-661): Hz. Peygamber şehre kan dökmeden girmek istedi ve genel af ilan etti. Kâbe putlardan temizlendi. Hz. Ömer ve Hz. Osman, çevredeki evleri satın alıp mescidi ilk kez genişletti.
+[fetih.0] (clear) 20 Ramazan 8'de (11 Ocak 630) yaklaşık 10.000 kişilik ordu dört koldan girdi. Kureyş'e genel af ilan edildi, Kâbe'deki putlar kaldırıldı.
+[fetih.1] (clear) 17'de (638) Hz. Ömer çevredeki evleri alıp yıktırdı ve mescidin etrafına adam boyundan alçak bir duvar çektirdi. Mescidin ilk duvarı budur.
+[fetih.2] (clear) Ümmü Nehşel seli Makâm-ı İbrâhim'i sürükledi. Hz. Ömer Mekke'ye gelip onu yerine koydurdu ve yukarı tarafa büyük taşlarla bir sel seddi yaptırdı.
+[fetih.3] (clear) 26'da (646-47) Hz. Osman mescidi yeniden genişletti. İlk gölgeliklerin (revak) onun zamanında yapıldığı nakledilir.
+[fetih.4] (clear) Hz. Ömer ve Hz. Osman Kâbe'yi Mısır'da dokunan beyaz ketenle (kabâtî) örttürdü.
+[fetih.k] Dağların yeri ve yüksekliği ile vadinin yönü yükseklik verisinden alındı (SRTM). Adam boyundan alçak duvar ve beyaz örtü kaynaktadır. Çizim 640 dolayını gösterir. / Duvardaki açıklıkların yeri tahmindir. Evlerin sayısı ve yeri tahmindir; Kâbe, mescid ve evler seçilsin diye araziye göre büyük çizildi.
+[emevi] Emevîler ve İbnü'z-Zübeyr (41-132 h. / 661-750): Şehir iki kuşatma gördü. Yanan Kâbe'yi Abdullah b. Zübeyr yeniden yaptı, Haccâc bir bölümünü eski hâline çevirdi. Mescide ilk mermer sütunlar ve sac ağacından çatı geldi.
+[emevi.0] (clear) 64'te (683) kuşatma sırasında çıkan yangında, sıraları taş ve ahşap olan Kâbe yandı.
+[emevi.1] (clear) Abdullah b. Zübeyr Kâbe'yi yirmi yedi zirâ yüksekliğinde, yer hizasında iki kapılı ve Hicr'den bir bölümü içine alarak yaptı.
+[emevi.2] (clear) 73'te (692) Haccâc şehri aldı ve Halife Abdülmelik'in emriyle Hicr tarafını yeniden Kureyş temeline çekti, batı kapısını kapattı.
+[emevi.3] (clear) Halife Velîd zamanında mescide ilk kez mermer sütunlar dikildi, süslü sac ağacından çatı yapıldı, kemer aralarına mozaik kondu.
+[emevi.4] (clear) Muâviye ve sonrakiler Mekke'de evler satın aldı, kuyular ve su yolları açtırdı.
+[emevi.k] Dağların yeri ve yüksekliği ile vadinin yönü yükseklik verisinden alındı (SRTM). Velîd'in mermer sütunları ve ahşap çatısı kaynaktadır. Çizim 710 dolayını gösterir. / Kâbe örtüsünün o yılki rengi tahmindir. Evlerin sayısı ve yeri tahmindir; Kâbe, mescid ve evler seçilsin diye araziye göre büyük çizildi.
+[abbasi] Abbâsîler ve ilk şerifler (132-656 h. / 750-1258): Mescid bugünkü eski çekirdeğinin biçimini Mehdî döneminde aldı: vadi yatağı kaydırıldı, Kâbe ortaya geldi. Zübeyde'nin su yolu şehre can verdi. 317'de Karmatîler Hacerülesved'i söküp götürdü.
+[abbasi.0] (clear) Mansûr (137-140) mescidi yaklaşık iki katına çıkardı; ilk minare onun zamanında yapıldı.

@@ -1,0 +1,32 @@
+Aşağıda Mekke tarihini anlatan Türkçe metinler var. Tarih ve dil bakımından gözden geçir. Köşeli parantez satır kimliğidir. Yalnızca SORUNLU satırları yaz: kimlik | BİLGİ ya da DİL | sorun | önerdiğin düzeltme | emin olup olmadığın. Emin değilsen açıkça söyle, cilt ve sayfa uydurma. Sonunda tek satır genel görüş.
+
+[abbasi.1] (clear) Mehdî, Kâbe'nin mescidin ortasında kalmadığını görünce vadi yatağını güneye kaydırttı ve mescidi o yana genişletti (161-167). Mısır ve Şam'dan gemiyle Cidde'ye gelen sütunlar arabalarla taşındı; avlu 484 sütunla çevrildi.
+[abbasi.2] (clear) Harun Reşid'in eşi Zübeyde, Huneyn tarafından Mekke'ye su getirtti. Aynizübeyde adıyla anılan su yolu yüzyıllarca onarılarak kullanıldı.
+[abbasi.3] (clear) 281'den sonra yıkılan Dârünnedve'nin yeri, 306'da da Bâb-ı İbrâhim avlusu mescide katıldı. Bundan sonra mescid yaklaşık bin yıl büyümedi.
+[abbasi.4] (clear) 317'de (930) Karmatîler hac günlerinde Mekke'yi bastı, çok kişiyi öldürdü ve Hacerülesved'i götürdü. Taş 339'da yerine kondu.
+[abbasi.5] (clear) 358'den (969) sonra şehri Hz. Hasan soyundan gelen şerifler yönetti.
+[abbasi.k] Dağların yeri ve yüksekliği ile vadinin yönü yükseklik verisinden alındı (SRTM). Mehdî'nin kareye yakın mescidi, minareler ve sel yatağının güneye alınışı Ezrakî'dedir. / Minarelerin biçimi tahmindir. Evlerin sayısı ve yeri tahmindir; Kâbe, mescid ve evler seçilsin diye araziye göre büyük çizildi.
+[memluk] Memlûkler ve şerifler (656-923 h. / 1258-1517): Şehri şerifler yönetti, Kahire'deki sultan himaye etti. Mekke'ye üç yandan surla girilirdi. 802'de mescidin batı tarafı yandı ve yeniden yapıldı. Bu dönemi Mekkeli tarihçi Fâsî ayrıntısıyla yazdı.
+[memluk.0] (clear) Dağların açık bıraktığı üç yerde sur vardı: üstte Ma'lât, batıda Şübeyke, altta Mâcin (Yemen) kapısı. Gerisini dağlar koruyordu.
+[memluk.1] (clear) Fâsî sur içinde 58 kuyu sayar.
+[memluk.2] (clear) 28 Şevval 802'de (1400) bir ribâtta çıkan ateş mescide sıçradı; batı tarafı ile kuzeyin bir bölümü yandı. Onarım 807'de tamamlandı.
+[memluk.3] (clear) Mescidin çevresinde medreseler, ribâtlar ve sebiller çoğaldı. Sultan Kayıtbay 884'te (1480) Mes'â yanında büyük bir medrese ve külliye yaptırdı.
+[memluk.k] Dağların yeri ve yüksekliği ile vadinin yönü yükseklik verisinden alındı (SRTM). İki ek avlu, dört mezhep makamı ve siyah örtü Fâsî'dedir. / Şehir surlarının vadideki tam hattı tahmindir. Evlerin sayısı ve yeri tahmindir; Kâbe, mescid ve evler seçilsin diye araziye göre büyük çizildi.
+[osmanli] Osmanlı dönemi (923-1342 h. / 1517-1924): Mescidin düz ahşap çatısı kubbelere çevrildi ve minare sayısı yediye çıktı. 1630 selinde yıkılan Kâbe yeniden yapıldı. Kaleler, su yolları, hastane ve matbaa eklendi.
+[osmanli.0] (clear) II. Selim'in başlattığı, III. Murad'ın 984'te (1576) tamamladığı imarda ahşap çatı yerine küçük kubbeler yapıldı. Bugün mataf kenarındaki kubbeli revak bu dönemin hatırasıdır.
+[osmanli.1] (clear) Aynizübeyde Kanûnî ve ardından gelen padişah zamanında onarıldı, Arafat suyu şehre ulaştırıldı.
+[osmanli.2] (clear) 1039'da (1630) sel Kâbe'nin duvarlarını yıktı. IV. Murad'ın emriyle ertesi yıl yeniden yapıldı; bugünkü Kâbe esas olarak bu yapıdır.
+[osmanli.3] (clear) Tepelerde Ecyâd (1781-83), Fülfül (1800-01) ve Hint (1806) kaleleri yapıldı. Ecyâd Kalesi 2001'de yıkıldı.
+[osmanli.4] (clear) 1916'da Şerif Hüseyin Osmanlı'ya karşı ayaklandı; şehir 1924'e kadar Hâşimî yönetiminde kaldı.
+[osmanli.k] Dağların yeri ve yüksekliği ile vadinin yönü yükseklik verisinden alındı (SRTM). Kubbeler ve yedi minare TDV İslâm Ansiklopedisi'nde ve eski fotoğraflarda görülür. / Evlerin tek tek biçimi tahmindir. Evlerin sayısı ve yeri tahmindir; Kâbe, mescid ve evler seçilsin diye araziye göre büyük çizildi.
+[bugun] Suudi dönemi ve bugün (1343 h. / 1924 - bugün): Tek ana caddeli bir vadi şehrinden milyonluk bir şehre. Mescid üç büyük genişletme gördü; Mes'â mescidin içine alındı. Dağlar tünellerle geçildi, eski mahallelerin çoğu kalktı.
+[bugun.0] (clear) Nüfus 1930'larda yaklaşık 60.000 idi; 1974'te 367.000, 1992'de 966.000, 2004'te 1.691.000 oldu.
+[bugun.1] (clear) 1955-1976 genişletmesinde Mes'â mescide katıldı, alan yaklaşık 160.000 m² oldu. 1988-1993'te batı yanına Kral Fahd bölümü eklendi.
+[bugun.2] (approx) 2011'de başlayan üçüncü genişletmede kuzeye büyük bir yeni yapı eklendi. Toplam alan haberlerde yaklaşık 750.000 m² olarak geçer; rakamlar kaynaktan kaynağa değişir.
+[bugun.3] (clear) 1930'larda tek ana cadde Cervel'den Ma'lât'a uzanırdı. Çevre yolları ve tüneller dağların ardında yeni mahalleler açtı.
+[bugun.k] Mescidin ve büyük yapıların ana hatları OpenStreetMap'ten alındı; bakış yönü batıdandır. / Yapıların cepheleri sadeleştirildi.
+[H-kureys] Duvarsız mescid (605-638, None m2): Kâbe'nin çevresi evlerle sarılı küçük bir açıklıktı; duvar yoktu. Evlerin arasındaki aralıklardan girilirdi. Kâbe, Kureyş'in 605 dolaylarında yaptığı on sekiz zirâlık yapıydı. | Çevrede duvar olmadığı ve evlerin Kâbe'ye baktığı Ezrakî'dedir. Kâbe'nin ölçüsü kaynaktan alındı. / Örtünün rengi, evlerin yeri ve sayısı tahmindir.
+[H-omer] Hz. Ömer (17 h. / 638, 3613 m2): Hz. Ömer yakındaki evleri satın alıp yıktırdı ve çevresine adam boyundan alçak bir duvar çektirdi. Mescidin ilk duvarı budur. | Adam boyundan alçak duvar ve beyaz örtü Ezrakî'dedir; alan bugünkü hesaplardan alındı. / Duvarın tam yeri ve açıklıkları tahmindir.
+[H-osman] Hz. Osman (26 h. / 646-47, 4482 m2): Hz. Osman yeni evler satın alarak mescidi genişletti. İlk üstü örtülü gölgeliklerin (revak) onun zamanında yapıldığı nakledilir; Ezrakî ise İbnü'z-Zübeyr'e kadar mescidin damsız olduğunu yazar. | İkinci genişletme kaynaktadır; ilk revak Hz. Osman'a nispet edilir. / Revakın direkleri ve hurma dalı örtüsü tahmindir; Ezrakî mescidin o gün çatısız olduğunu da aktarır.
+[H-velid] İbnü'z-Zübeyr'den Velîd'e (65-91 h. / 684-710, 10270 m2): Abdullah b. Zübeyr mescidi doğuya doğru genişletti. Velîd zamanında mermer sütunlar, süslü sac ağacından çatı ve kemer aralarında mozaik yapıldı. Kâbe bu dönemde yirmi yedi zirâya yükseldi. | Mermer sütunlar ve süslü sac ağacı çatı Ezrakî'dedir. / Örtünün o yılki rengi ve zemzem yapısının biçimi tahmindir.
+[H-mansur] Mansûr (137-140 h. / 754-757, None m2): Halife Mansûr mescidi kuzeye ve batıya doğru yaklaşık iki katına çıkardı. Kuzeybatı köşesine bir minare yaptırdı. Güneyde vadi yatağı olduğu için o yana büyüyemedi. | Kuzeye ve batıya büyüme ile ilk minarenin bu köşede oluşu Ezrakî'dedir. / Minarenin biçimi tahmindir.

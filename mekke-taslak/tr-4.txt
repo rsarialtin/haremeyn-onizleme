@@ -1,0 +1,5 @@
+Aşağıda Mekke tarihini anlatan Türkçe metinler var. Tarih ve dil bakımından gözden geçir. Köşeli parantez satır kimliğidir. Yalnızca SORUNLU satırları yaz: kimlik | BİLGİ ya da DİL | sorun | önerdiğin düzeltme | emin olup olmadığın. Emin değilsen açıkça söyle, cilt ve sayfa uydurma. Sonunda tek satır genel görüş.
+
+[S-cirane-umre] Peygamber Efendimiz Ci'râne'den ne için ihrama girdi? ['Veda haccı', 'Umre', 'Bayram namazı', 'İstiska duası'] doğru=Umre | Buhârî 1780: Huneyn ganimetlerini dağıttığı Ci'râne'den umre yaptı.
+[S-hudeybiye-biat] Hudeybiye'de sahâbîler Peygamber Efendimiz'e nerede biat ettiler? ['Bir mağarada', 'Bir kuyunun içinde', "Kâbe'nin yanında", 'Bir ağacın altında'] doğru=Bir ağacın altında | Fetih 48/18: ağaç altında biat edenlerden Allah'ın hoşnut olduğu bildirilir (Rıdvân Biatı).
+[S-tuva-gusul] Abdullah b. Ömer, Mekke'ye girmeden önce Zî Tuvâ'da ne yapardı? ['Kurban keserdi', 'Tıraş olurdu', 'Geceler, sabah gusül alırdı', 'Üç gün beklerdi'] doğru=Geceler, sabah gusül alırdı | Buhârî 1573: Zî Tuvâ'da geceler, sabah namazını kılıp guslederdi; Peygamber Efendimiz'in de böyle yaptığını söylerdi.
