@@ -1,0 +1,404 @@
+{
+ "surum": 1,
+ "sehirler": {
+  "mekke": {
+   "kaynak": {
+    "ad": {
+     "tr": "Mescid-i Harâm ve Mescid-i Nebevî Din İşleri Başkanlığı",
+     "en": "Presidency of Religious Affairs at the Two Holy Mosques",
+     "ar": "رئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي"
+    },
+    "url": "https://prh.gov.sa/ar/almasjed_alharam/imem-muadhen-makka"
+   },
+   "alindi": "2026-12-24",
+   "gunler": {
+    "2026-12-20": {
+     "fajr": {
+      "tr": "Abdullah el-Cühenî",
+      "en": "Abdullah Al-Juhany",
+      "ar": "عبدالله الجهني"
+     },
+     "dhuhr": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     },
+     "asr": {
+      "tr": "Yâsir ed-Devserî",
+      "en": "Yasser Al-Dosari",
+      "ar": "ياسر الدوسري"
+     },
+     "maghrib": {
+      "tr": "Faysal Gazzâvî",
+      "en": "Faisal Ghazzawi",
+      "ar": "فيصل غزاوي"
+     },
+     "isha": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     }
+    },
+    "2026-12-21": {
+     "fajr": {
+      "tr": "Abdullah el-Cühenî",
+      "en": "Abdullah Al-Juhany",
+      "ar": "عبدالله الجهني"
+     },
+     "dhuhr": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     },
+     "asr": {
+      "tr": "Yâsir ed-Devserî",
+      "en": "Yasser Al-Dosari",
+      "ar": "ياسر الدوسري"
+     },
+     "maghrib": {
+      "tr": "Faysal Gazzâvî",
+      "en": "Faisal Ghazzawi",
+      "ar": "فيصل غزاوي"
+     },
+     "isha": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     }
+    },
+    "2026-12-22": {
+     "fajr": {
+      "tr": "Abdullah el-Cühenî",
+      "en": "Abdullah Al-Juhany",
+      "ar": "عبدالله الجهني"
+     },
+     "dhuhr": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     },
+     "asr": {
+      "tr": "Yâsir ed-Devserî",
+      "en": "Yasser Al-Dosari",
+      "ar": "ياسر الدوسري"
+     },
+     "maghrib": {
+      "tr": "Faysal Gazzâvî",
+      "en": "Faisal Ghazzawi",
+      "ar": "فيصل غزاوي"
+     },
+     "isha": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     }
+    },
+    "2026-12-23": {
+     "fajr": {
+      "tr": "Abdullah el-Cühenî",
+      "en": "Abdullah Al-Juhany",
+      "ar": "عبدالله الجهني"
+     },
+     "dhuhr": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     },
+     "asr": {
+      "tr": "Yâsir ed-Devserî",
+      "en": "Yasser Al-Dosari",
+      "ar": "ياسر الدوسري"
+     },
+     "maghrib": {
+      "tr": "Faysal Gazzâvî",
+      "en": "Faisal Ghazzawi",
+      "ar": "فيصل غزاوي"
+     },
+     "isha": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     }
+    },
+    "2026-12-24": {
+     "fajr": {
+      "tr": "Abdullah el-Cühenî",
+      "en": "Abdullah Al-Juhany",
+      "ar": "عبدالله الجهني"
+     },
+     "dhuhr": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     },
+     "asr": {
+      "tr": "Yâsir ed-Devserî",
+      "en": "Yasser Al-Dosari",
+      "ar": "ياسر الدوسري"
+     },
+     "maghrib": {
+      "tr": "Faysal Gazzâvî",
+      "en": "Faisal Ghazzawi",
+      "ar": "فيصل غزاوي"
+     },
+     "isha": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     }
+    },
+    "2026-12-25": {
+     "fajr": {
+      "tr": "Abdullah el-Cühenî",
+      "en": "Abdullah Al-Juhany",
+      "ar": "عبدالله الجهني"
+     },
+     "asr": {
+      "tr": "Yâsir ed-Devserî",
+      "en": "Yasser Al-Dosari",
+      "ar": "ياسر الدوسري"
+     },
+     "maghrib": {
+      "tr": "Faysal Gazzâvî",
+      "en": "Faisal Ghazzawi",
+      "ar": "فيصل غزاوي"
+     },
+     "isha": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     }
+    },
+    "2026-12-26": {
+     "fajr": {
+      "tr": "Abdullah el-Cühenî",
+      "en": "Abdullah Al-Juhany",
+      "ar": "عبدالله الجهني"
+     },
+     "dhuhr": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     },
+     "asr": {
+      "tr": "Yâsir ed-Devserî",
+      "en": "Yasser Al-Dosari",
+      "ar": "ياسر الدوسري"
+     },
+     "maghrib": {
+      "tr": "Faysal Gazzâvî",
+      "en": "Faisal Ghazzawi",
+      "ar": "فيصل غزاوي"
+     },
+     "isha": {
+      "tr": "Bedr et-Türkî",
+      "en": "Badr Al-Turki",
+      "ar": "بدر التركي"
+     }
+    }
+   }
+  },
+  "medine": {
+   "kaynak": {
+    "ad": {
+     "tr": "Mescid-i Harâm ve Mescid-i Nebevî Din İşleri Başkanlığı",
+     "en": "Presidency of Religious Affairs at the Two Holy Mosques",
+     "ar": "رئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي"
+    },
+    "url": "https://prh.gov.sa/ar/almasjed_alnabawi/imem-muadhen-madina"
+   },
+   "alindi": "2026-12-24",
+   "gunler": {
+    "2026-12-20": {
+     "fajr": {
+      "tr": "Muhammed Berhecî",
+      "en": "Muhammad Barhaji",
+      "ar": "محمد برهجي"
+     },
+     "dhuhr": {
+      "tr": "Abdülbârî es-Sübeytî",
+      "en": "Abdulbari Al-Thubaity",
+      "ar": "عبدالباري الثبيتي"
+     },
+     "asr": {
+      "tr": "Ali el-Huzeyfî",
+      "en": "Ali Al-Hudhaify",
+      "ar": "علي الحذيفي"
+     },
+     "maghrib": {
+      "tr": "Salâh el-Büdeyr",
+      "en": "Salah Al-Budair",
+      "ar": "صلاح البدير"
+     },
+     "isha": {
+      "tr": "Abdülmuhsin el-Kāsım",
+      "en": "Abdulmohsen Al-Qasim",
+      "ar": "عبدالمحسن القاسم"
+     }
+    },
+    "2026-12-21": {
+     "fajr": {
+      "tr": "Muhammed Berhecî",
+      "en": "Muhammad Barhaji",
+      "ar": "محمد برهجي"
+     },
+     "dhuhr": {
+      "tr": "Abdülbârî es-Sübeytî",
+      "en": "Abdulbari Al-Thubaity",
+      "ar": "عبدالباري الثبيتي"
+     },
+     "asr": {
+      "tr": "Ali el-Huzeyfî",
+      "en": "Ali Al-Hudhaify",
+      "ar": "علي الحذيفي"
+     },
+     "maghrib": {
+      "tr": "Salâh el-Büdeyr",
+      "en": "Salah Al-Budair",
+      "ar": "صلاح البدير"
+     },
+     "isha": {
+      "tr": "Abdülmuhsin el-Kāsım",
+      "en": "Abdulmohsen Al-Qasim",
+      "ar": "عبدالمحسن القاسم"
+     }
+    },
+    "2026-12-22": {
+     "fajr": {
+      "tr": "Muhammed Berhecî",
+      "en": "Muhammad Barhaji",
+      "ar": "محمد برهجي"
+     },
+     "dhuhr": {
+      "tr": "Abdülbârî es-Sübeytî",
+      "en": "Abdulbari Al-Thubaity",
+      "ar": "عبدالباري الثبيتي"
+     },
+     "asr": {
+      "tr": "Ali el-Huzeyfî",
+      "en": "Ali Al-Hudhaify",
+      "ar": "علي الحذيفي"
+     },
+     "maghrib": {
+      "tr": "Salâh el-Büdeyr",
+      "en": "Salah Al-Budair",
+      "ar": "صلاح البدير"
+     },
+     "isha": {
+      "tr": "Abdülmuhsin el-Kāsım",
+      "en": "Abdulmohsen Al-Qasim",
+      "ar": "عبدالمحسن القاسم"
+     }
+    },
+    "2026-12-23": {
+     "fajr": {
+      "tr": "Muhammed Berhecî",
+      "en": "Muhammad Barhaji",
+      "ar": "محمد برهجي"
+     },
+     "dhuhr": {
+      "tr": "Abdülbârî es-Sübeytî",
+      "en": "Abdulbari Al-Thubaity",
+      "ar": "عبدالباري الثبيتي"
+     },
+     "asr": {
+      "tr": "Ali el-Huzeyfî",
+      "en": "Ali Al-Hudhaify",
+      "ar": "علي الحذيفي"
+     },
+     "maghrib": {
+      "tr": "Salâh el-Büdeyr",
+      "en": "Salah Al-Budair",
+      "ar": "صلاح البدير"
+     },
+     "isha": {
+      "tr": "Abdülmuhsin el-Kāsım",
+      "en": "Abdulmohsen Al-Qasim",
+      "ar": "عبدالمحسن القاسم"
+     }
+    },
+    "2026-12-24": {
+     "fajr": {
+      "tr": "Muhammed Berhecî",
+      "en": "Muhammad Barhaji",
+      "ar": "محمد برهجي"
+     },
+     "dhuhr": {
+      "tr": "Abdülbârî es-Sübeytî",
+      "en": "Abdulbari Al-Thubaity",
+      "ar": "عبدالباري الثبيتي"
+     },
+     "asr": {
+      "tr": "Ali el-Huzeyfî",
+      "en": "Ali Al-Hudhaify",
+      "ar": "علي الحذيفي"
+     },
+     "maghrib": {
+      "tr": "Salâh el-Büdeyr",
+      "en": "Salah Al-Budair",
+      "ar": "صلاح البدير"
+     },
+     "isha": {
+      "tr": "Abdülmuhsin el-Kāsım",
+      "en": "Abdulmohsen Al-Qasim",
+      "ar": "عبدالمحسن القاسم"
+     }
+    },
+    "2026-12-25": {
+     "fajr": {
+      "tr": "Muhammed Berhecî",
+      "en": "Muhammad Barhaji",
+      "ar": "محمد برهجي"
+     },
+     "asr": {
+      "tr": "Ali el-Huzeyfî",
+      "en": "Ali Al-Hudhaify",
+      "ar": "علي الحذيفي"
+     },
+     "maghrib": {
+      "tr": "Salâh el-Büdeyr",
+      "en": "Salah Al-Budair",
+      "ar": "صلاح البدير"
+     },
+     "isha": {
+      "tr": "Abdülmuhsin el-Kāsım",
+      "en": "Abdulmohsen Al-Qasim",
+      "ar": "عبدالمحسن القاسم"
+     },
+     "jumua": {
+      "tr": "Abdülbârî es-Sübeytî",
+      "en": "Abdulbari Al-Thubaity",
+      "ar": "عبدالباري الثبيتي"
+     }
+    },
+    "2026-12-26": {
+     "fajr": {
+      "tr": "Muhammed Berhecî",
+      "en": "Muhammad Barhaji",
+      "ar": "محمد برهجي"
+     },
+     "dhuhr": {
+      "tr": "Abdülbârî es-Sübeytî",
+      "en": "Abdulbari Al-Thubaity",
+      "ar": "عبدالباري الثبيتي"
+     },
+     "asr": {
+      "tr": "Ali el-Huzeyfî",
+      "en": "Ali Al-Hudhaify",
+      "ar": "علي الحذيفي"
+     },
+     "maghrib": {
+      "tr": "Salâh el-Büdeyr",
+      "en": "Salah Al-Budair",
+      "ar": "صلاح البدير"
+     },
+     "isha": {
+      "tr": "Abdülmuhsin el-Kāsım",
+      "en": "Abdulmohsen Al-Qasim",
+      "ar": "عبدالمحسن القاسم"
+     }
+    }
+   }
+  }
+ }
+}
