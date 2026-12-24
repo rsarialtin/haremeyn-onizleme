@@ -1,0 +1,44 @@
+# Önizleme/site deposunda .github/workflows/ altına konur (tool/web/isler/README.md).
+name: Site dosyaları
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-dosyalari
+
+jobs:
+  yaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      # Biri takılırsa öteki yine çalışsın; eldeki dosya yerinde kalır.
+      - name: Hava
+        id: hava
+        continue-on-error: true
+        run: python3 isler/hava.py hava/hava.json
+      - name: Ziyaretçi bildirimleri
+        id: bildirim
+        continue-on-error: true
+        run: python3 isler/bildirim.py durum/ziyaret.json
+      - name: Değiştiyse yayımla
+        run: |
+          mkdir -p hava durum
+          git add hava durum
+          git diff --cached --quiet && exit 0
+          git config user.name "site-dosyalari"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Hava ve ziyaretçi bildirimleri"
+          git pull -q --rebase origin main
+          git push -q
+      # Biri bile düşse iş kırmızı biter: eski bildirimler silinemiyorsa
+      # gizlilik metnindeki süre sessizce aşılmasın.
+      - name: Hata varsa göster
+        if: steps.hava.outcome == 'failure' || steps.bildirim.outcome == 'failure'
+        run: exit 1
