@@ -1,0 +1,200 @@
+{
+ "schema": 1,
+ "version": "20261226184004",
+ "lang": "tr",
+ "sections": [
+  {
+   "id": "siyer",
+   "title": "Siyer",
+   "total_texts": 135,
+   "bytes": 3397617,
+   "seconds": 811,
+   "files": [
+    {
+     "id": "siyer-1",
+     "text_sha256": "e2b2e7ff42f74f618a59a11528cfccad1844c9be07fb999c5cc7c183c867e275",
+     "url": "siyer/63a9e1c37cb04e6b.mp3",
+     "sha256": "63a9e1c37cb04e6b989be1b353facc2575d18a5feb0f092d7b6342d371a14fd3",
+     "bytes": 215991,
+     "seconds": 52
+    },
+    {
+     "id": "siyer-2",
+     "text_sha256": "b6cbfe485c739976c4e580bb08ef14e1110205ea7015f3da0aa35c5975c793b0",
+     "url": "siyer/127569c0a6f99cbf.mp3",
+     "sha256": "127569c0a6f99cbfa558ca2835bd1080759b8751d75390064043f1f2304912f7",
+     "bytes": 154647,
+     "seconds": 37
+    },
+    {
+     "id": "siyer-3",
+     "text_sha256": "7bdc5e826564855b47c753d2faac6a7c13028b2ba190af0643a3d5e0f1ff0f4d",
+     "url": "siyer/b2ffc0566f723082.mp3",
+     "sha256": "b2ffc0566f723082d735b9fd5f807175ab2ce856fd4b8bc31b6ae06b074cb79c",
+     "bytes": 123159,
+     "seconds": 29
+    },
+    {
+     "id": "siyer-4",
+     "text_sha256": "7bc1743391b3dab8d5055412ab3573322484d7ebf4e2b1a1571656d4fa16d415",
+     "url": "siyer/8e7fcdab7684abea.mp3",
+     "sha256": "8e7fcdab7684abea3fff282347fa35aa3809293f1a3ff62c060533561d2af97c",
+     "bytes": 155703,
+     "seconds": 37
+    },
+    {
+     "id": "siyer-5",
+     "text_sha256": "efa49e2f9def4986142e38031df99e6ebb5cf0b7879b99780787144ba4410497",
+     "url": "siyer/99ecaae605999570.mp3",
+     "sha256": "99ecaae605999570b5550d1bdc74be8d01efbb35581c65c149c4f7559013adee",
+     "bytes": 120855,
+     "seconds": 29
+    },
+    {
+     "id": "siyer-6",
+     "text_sha256": "fac0cdd9ec7d1441093dcc1f768ad464c6e68ac4c21b1abd405eb29920e1e8a1",
+     "url": "siyer/065de69848e34b89.mp3",
+     "sha256": "065de69848e34b892bc2f8b758b9a291eb2b67dbc7ede3ecd48543ac8dc81e00",
+     "bytes": 102231,
+     "seconds": 24
+    },
+    {
+     "id": "siyer-7",
+     "text_sha256": "23472393aaa05519334e97e18042d58ce5afdd1cebcfffce8d731b1a83eafb51",
+     "url": "siyer/0a8a9cb80bb0e84c.mp3",
+     "sha256": "0a8a9cb80bb0e84c6ada9a6a4ed6034e62e6976fda18e69df562d521d69b66b5",
+     "bytes": 131991,
+     "seconds": 31
+    },
+    {
+     "id": "siyer-8",
+     "text_sha256": "7ce4b8fa08285bb1ef890991b64d09f3002071898a6b3f63c6acaee56c09561b",
+     "url": "siyer/9ae1b7fc3264a223.mp3",
+     "sha256": "9ae1b7fc3264a223b614618061c0a52b4b9351cd200b38889ab6ed7bda41b7f2",
+     "bytes": 100311,
+     "seconds": 24
+    },
+    {
+     "id": "siyer-9",
+     "text_sha256": "7ea003ddad158e7744c8daae90f751c5de02def7cf8995e86b7298ae95f9540e",
+     "url": "siyer/354e9951a9243365.mp3",
+     "sha256": "354e9951a9243365b40c14b7edd9c3aef76a9106556dc11cfa797bec85eba4d5",
+     "bytes": 116823,
+     "seconds": 28
+    },
+    {
+     "id": "siyer-10",
+     "text_sha256": "ef52d57c64a2a92e0a9af77d0cedc7907e3a24091a734d42fa02f4e91e3d24d1",
+     "url": "siyer/cc9b10f30fff539e.mp3",
+     "sha256": "cc9b10f30fff539ea6401c537357716cfd3696d9830e25199aa56fcfa273ce9e",
+     "bytes": 130839,
+     "seconds": 31
+    },
+    {
+     "id": "siyer-11",
+     "text_sha256": "90e21f8e55016785cbd7f828f7a9dd422cb10a930da29de9100bf642cdf10272",
+     "url": "siyer/b50ba9cb46facfb9.mp3",
+     "sha256": "b50ba9cb46facfb912a52e0754c5a9d0273adbff6917768bc6c3e463980dcff0",
+     "bytes": 154935,
+     "seconds": 37
+    },
+    {
+     "id": "siyer-12",
+     "text_sha256": "fb0ba8d602e8951118e42de11d606ada295ca18b58f093c7eed79059757ad429",
+     "url": "siyer/d1299334e81a4ef0.mp3",
+     "sha256": "d1299334e81a4ef0c43e5cb5f62dd6f0db77f3d9a10b127a0402fdf4fc2182cd",
+     "bytes": 131799,
+     "seconds": 31
+    },
+    {
+     "id": "siyer-13",
+     "text_sha256": "b2b59ac0a057db3c934a8db2da9472a2a60eb89c908a1864e8a0973d1d9575c6",
+     "url": "siyer/789e296d96bc8497.mp3",
+     "sha256": "789e296d96bc849791303f3185ed14d80d9ad223dcdbb436aae42d6b4fc52088",
+     "bytes": 223191,
+     "seconds": 54
+    },
+    {
+     "id": "siyer-14",
+     "text_sha256": "9d891bcf8605e8d3e6e8dd53c563d28f9636c9ccabefa41aa900da0d8b2970bf",
+     "url": "siyer/496ac36efeecafbf.mp3",
+     "sha256": "496ac36efeecafbff1460773df6117ef2b23f375784ae61504c382bce2172921",
+     "bytes": 156663,
+     "seconds": 38
+    },
+    {
+     "id": "siyer-15",
+     "text_sha256": "d96c16178e7fedbf4faa0ad721b1899b622993bc5113fa2949aa31715e147ef4",
+     "url": "siyer/ade6b5d42cfeaebd.mp3",
+     "sha256": "ade6b5d42cfeaebd25af238b7b70b778cfe8a08c420dbe52db8886229d6ebcbd",
+     "bytes": 211095,
+     "seconds": 51
+    },
+    {
+     "id": "siyer-16",
+     "text_sha256": "b55f13fa9fb260f98f55fd448c19a280dcbc2bf56814ac78830a6b405c550eb8",
+     "url": "siyer/5c9357eb48e55082.mp3",
+     "sha256": "5c9357eb48e55082d1dc7a72e754028294be966f4255381e56b8b1815b4c9020",
+     "bytes": 119895,
+     "seconds": 28
+    },
+    {
+     "id": "siyer-17",
+     "text_sha256": "9d86af14320eaa7ce6efd737ac090f20d6e464b1abf7299a749507cbc9f344fb",
+     "url": "siyer/2600c9f42c2e01d4.mp3",
+     "sha256": "2600c9f42c2e01d49d4ea3c4119987241d1e20a86769e608c5a3d76f4827a2be",
+     "bytes": 156759,
+     "seconds": 38
+    },
+    {
+     "id": "siyer-18",
+     "text_sha256": "179ce5318cf97a8c1ab2e0704e7380d2f92073843b76bb2cec8858b6061f382e",
+     "url": "siyer/278e7bbce6e575f4.mp3",
+     "sha256": "278e7bbce6e575f41029f246dd7bc814caea90d866cf01a3d5228dc53cb475c2",
+     "bytes": 118263,
+     "seconds": 28
+    },
+    {
+     "id": "siyer-19",
+     "text_sha256": "f5217a8ad5359e048f26d541c8d175ff42515872a5d3c53512f09f5a1bae3eed",
+     "url": "siyer/b4843785677d000a.mp3",
+     "sha256": "b4843785677d000a455f924082bb5932974d2293a049770100ddadae263b3a15",
+     "bytes": 171927,
+     "seconds": 41
+    },
+    {
+     "id": "siyer-20",
+     "text_sha256": "0bf0fd6b1a4253bb9d7cd41e9a2fa2068fa4c8cf4dcde46aff8d0c8ab8a4c3a2",
+     "url": "siyer/c57ddb43c4f8fc02.mp3",
+     "sha256": "c57ddb43c4f8fc02ce3c5dcfa71c5bb17dfbc3aedfaf8d040478dd37c0339da3",
+     "bytes": 157623,
+     "seconds": 38
+    },
+    {
+     "id": "siyer-21",
+     "text_sha256": "836011c52ab399b77cb2bf350a4a6cb2afdb6335033b626a0d03898a3f5d7161",
+     "url": "siyer/273cb247e1f95777.mp3",
+     "sha256": "273cb247e1f9577757d29f9e05c7446001dc81fd4dabdf5e1d7757feadac8825",
+     "bytes": 155799,
+     "seconds": 37
+    },
+    {
+     "id": "siyer-22",
+     "text_sha256": "23c99353916894af36a5a3d534f35cf6a0a60b69941bbe66909e52a1c3bec2b1",
+     "url": "siyer/807af45354476d75.mp3",
+     "sha256": "807af45354476d75fa457931a3297aac5b2c202303a5d6f325df235992194bb2",
+     "bytes": 143127,
+     "seconds": 34
+    },
+    {
+     "id": "siyer-23",
+     "text_sha256": "10ebf95ddb83ce6bdbf8d2ede70cc5b11fa0500f102ba8c2ae0429b05a06d6fe",
+     "url": "siyer/a346f856a83ab9da.mp3",
+     "sha256": "a346f856a83ab9dab2784f440cc7a18c393eb53f3758a2a77cb75b790374edf2",
+     "bytes": 143991,
+     "seconds": 34
+    }
+   ]
+  }
+ ]
+}
