@@ -1,7 +1,7 @@
 {
-  "schema": 12,
-  "content_version": "20261224205838",
-  "sha256": "0f5523f4471cf26e5a97b5774fdff8a9b5e1a2d8e3a00df4e9d454345401b7e9",
-  "size": 13942784,
+  "schema": 13,
+  "content_version": "20261225161453",
+  "sha256": "c61993bf80e812c8e57233fbef39627b1a7d359ad65f0c656694f12a58b8463d",
+  "size": 14323712,
   "url": "icerik.sqlite"
 }
