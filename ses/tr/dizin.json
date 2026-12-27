@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261227062855",
+ "version": "20261227083548",
  "lang": "tr",
  "sections": [
   {
@@ -1954,6 +1954,655 @@
      "sha256": "47abeea5385d4bb2089b4fc8899ad900ff35e02dba2813445879a4044e013b40",
      "bytes": 167511,
      "seconds": 40
+    }
+   ]
+  },
+  {
+   "id": "mekanlar",
+   "title": "Mekânlar",
+   "total_texts": 80,
+   "bytes": 9288720,
+   "seconds": 2203,
+   "files": [
+    {
+     "id": "mescid-i-nebevi",
+     "text_sha256": "ee56a6ed44b774e93af2455a5f2e754725876c94bbf7350caae06159d876c1b9",
+     "url": "mekanlar/abcca2b9c5990825.mp3",
+     "sha256": "abcca2b9c5990825581e730c3308c543a50bd427c29d590ec14849a6a3b5faa4",
+     "bytes": 231927,
+     "seconds": 56
+    },
+    {
+     "id": "kuba-mescidi",
+     "text_sha256": "bce45460789fcfce6327d341f09ba0eba5402faa94b28485df1779e719779fef",
+     "url": "mekanlar/3729ddc9797384fe.mp3",
+     "sha256": "3729ddc9797384fe806bb4cd40539e58d35ad8d4ab614cbbc5723afba48aa112",
+     "bytes": 181047,
+     "seconds": 44
+    },
+    {
+     "id": "baki",
+     "text_sha256": "7b9285921dd835eb715bb344ce1f25c6f4c0ecbbbfbf300325e77335f26f1c71",
+     "url": "mekanlar/222b5d4d1876b1f2.mp3",
+     "sha256": "222b5d4d1876b1f2aa360ff9035a0eb6dc346af2114994f1e8d80db05acd03af",
+     "bytes": 198711,
+     "seconds": 48
+    },
+    {
+     "id": "uhud-sehitligi",
+     "text_sha256": "80328e70bb52066fa4f2268a444b36c5f057ef7c8220eacf0a29976fd474393e",
+     "url": "mekanlar/0f045e8943f6e61e.mp3",
+     "sha256": "0f045e8943f6e61e0816ab897767fcd912fe4651c3f9cd2bf45f9bfe0b330028",
+     "bytes": 169335,
+     "seconds": 41
+    },
+    {
+     "id": "okcular-tepesi",
+     "text_sha256": "ab3b64915dad9b71dc6f5512c48f9db863ae9b29f46cd5175f7fdd1dcd8cb505",
+     "url": "mekanlar/f4fb66e7ff3a65d0.mp3",
+     "sha256": "f4fb66e7ff3a65d01335d30c002143b070da834d16353adf9f144ceaa4c9e63b",
+     "bytes": 153015,
+     "seconds": 37
+    },
+    {
+     "id": "kibleteyn",
+     "text_sha256": "b884d0da229efb3b332ebe7a23990973be64f67dda409e5b24860d36f1f42e47",
+     "url": "mekanlar/296b5d4b53304492.mp3",
+     "sha256": "296b5d4b53304492e190994fde9f15d763b0eea318473b65395d2029e5977ac0",
+     "bytes": 192759,
+     "seconds": 47
+    },
+    {
+     "id": "yedi-mescitler",
+     "text_sha256": "75b44769b071a054b323313b58c35ae6b950defcbb4bf489a916986f23852e74",
+     "url": "mekanlar/4630ca5602acb2bd.mp3",
+     "sha256": "4630ca5602acb2bd18131092d6632da13633fef9cf76d1e4e9ca2e3761320078",
+     "bytes": 160407,
+     "seconds": 39
+    },
+    {
+     "id": "cuma-mescidi",
+     "text_sha256": "ccbe5fc02a19bf0dcd2ed632a04d71c8195d48e56fcc5d82db8fe61bb9a3d9b0",
+     "url": "mekanlar/b02676e4f53a8c5c.mp3",
+     "sha256": "b02676e4f53a8c5cd52b01ade1119e39218c78893d2882290c4c3abf2937dbab",
+     "bytes": 175671,
+     "seconds": 42
+    },
+    {
+     "id": "icabe-mescidi",
+     "text_sha256": "75fdcb4b86f9377b781a94b68c5401a5d7747e694d31ee83d2c0fe84056fff0a",
+     "url": "mekanlar/307ae5294dee2739.mp3",
+     "sha256": "307ae5294dee27397b0005a5954fc96a4ab1ee86dc2d48f918ce39119682aed0",
+     "bytes": 152727,
+     "seconds": 37
+    },
+    {
+     "id": "bir-eris",
+     "text_sha256": "eafad71b1a50cc56bb388a916b1bc5f6fd94f794c2861c7d74235ca35559136a",
+     "url": "mekanlar/5cb3d8ad08247be7.mp3",
+     "sha256": "5cb3d8ad08247be73672d00a47ce40b3127a2b96f30e9e0f14462a59bc78439f",
+     "bytes": 223191,
+     "seconds": 54
+    },
+    {
+     "id": "gamame-mescidi",
+     "text_sha256": "de096ce2a844e28437160fc5df5a0988b4c56726df7fcbcd5082919df6d6099f",
+     "url": "mekanlar/f151ed815b4dc476.mp3",
+     "sha256": "f151ed815b4dc4767c973e2cdc544135e3df117c6fbfa7947e7fcfb5abedf95e",
+     "bytes": 154167,
+     "seconds": 37
+    },
+    {
+     "id": "ebu-bekir-mescidi",
+     "text_sha256": "1eaf5d6f015d114d539b15df7b638291e2b93dfa4b55f840bc424677fb35f7ea",
+     "url": "mekanlar/1d002204dfc61059.mp3",
+     "sha256": "1d002204dfc61059f188a90e8bca5c9c9084f741b2b3146282cd372c31fc561d",
+     "bytes": 90327,
+     "seconds": 21
+    },
+    {
+     "id": "omer-mescidi",
+     "text_sha256": "df860571ce9721d6aedec9425a006aea20782a8f39cc4253fc4fefa8cfde799b",
+     "url": "mekanlar/16b017d309f67982.mp3",
+     "sha256": "16b017d309f679823024219b35505ad5d5ea21307449ce050cd5de23cd999db4",
+     "bytes": 89559,
+     "seconds": 21
+    },
+    {
+     "id": "sukya-mescidi",
+     "text_sha256": "68a03076c2613cae497dff0e176b21fc84ad1b3638a5b026fa3f257fc2170693",
+     "url": "mekanlar/db33026e3c1b4a16.mp3",
+     "sha256": "db33026e3c1b4a163074efc9175a9e87c44e8586b64098dd1d54b0771116ee31",
+     "bytes": 155991,
+     "seconds": 37
+    },
+    {
+     "id": "raye-mescidi",
+     "text_sha256": "24b8223b6ac007eda292932a089c8c80e5a88692c908979c6866408db23d2b08",
+     "url": "mekanlar/e1a95ccd396a8a91.mp3",
+     "sha256": "e1a95ccd396a8a9134c67d5f463e80948b18425ca872208da42db2bff0b553be",
+     "bytes": 93783,
+     "seconds": 22
+    },
+    {
+     "id": "beni-uneyf-mescidi",
+     "text_sha256": "ed2b0f0cc7fe1ea7efdc9b50681c89e44752e71242c80afc6902d9b47cb35dc6",
+     "url": "mekanlar/f65f81b7cef87ccc.mp3",
+     "sha256": "f65f81b7cef87cccc1e9b568e361386e3c321a2c0e6a64718f7b1b4d3a674eaa",
+     "bytes": 84087,
+     "seconds": 20
+    },
+    {
+     "id": "bir-gars",
+     "text_sha256": "e067fb5cc49a40b09f7cd6f8828eb1c8277268003acd7db88ed0b6757bb41dc6",
+     "url": "mekanlar/294f31f9759f1863.mp3",
+     "sha256": "294f31f9759f18632203b87f6f7ec2d953001c1d4953f8f27586ea82ffc6be12",
+     "bytes": 115767,
+     "seconds": 27
+    },
+    {
+     "id": "urve-kasri",
+     "text_sha256": "51d5e9e4cd7a39ac8d546ee3e08bbc191029f038289fecea961e4185b5fadc86",
+     "url": "mekanlar/845f9bdd8eaf8a23.mp3",
+     "sha256": "845f9bdd8eaf8a23786172cf909a3ad13659d9983216e21729ad6b8607bad2e3",
+     "bytes": 162039,
+     "seconds": 39
+    },
+    {
+     "id": "bir-fukayr",
+     "text_sha256": "7c822ee49f08c2db9c81b820ea6c9b8015c933bbb80823b6390a42df2e1ca698",
+     "url": "mekanlar/5c2eeb0bc548a6cb.mp3",
+     "sha256": "5c2eeb0bc548a6cbace4a1727ba457b162961a0a96d8f1d26cd667c1a8d6a9e5",
+     "bytes": 152439,
+     "seconds": 37
+    },
+    {
+     "id": "fesh-mescidi",
+     "text_sha256": "b9f8405a4ea13d8d10474e667e667cf84affedddcb852f6470d9a1e55caf124f",
+     "url": "mekanlar/8262734fc0a9f96b.mp3",
+     "sha256": "8262734fc0a9f96b7dd94a7d75d5e1df722f00163bc802cf01e3910ec3440e7d",
+     "bytes": 87351,
+     "seconds": 20
+    },
+    {
+     "id": "zulhuleyfe",
+     "text_sha256": "f8f9f6331c047c8fa93d5b214966654e480f49a13edc0219da632186987b168f",
+     "url": "mekanlar/6995f6b8cd0a327e.mp3",
+     "sha256": "6995f6b8cd0a327e220ad3a8bb96378ed176a0406f4deeefe162f1d6c0be00ac",
+     "bytes": 145911,
+     "seconds": 35
+    },
+    {
+     "id": "ali-mescidi",
+     "text_sha256": "cea3b9de5e930336e6aacab71c91f19f09dc7edfe9af62649eba1e8526d7de12",
+     "url": "mekanlar/bb6a3971e6ae1627.mp3",
+     "sha256": "bb6a3971e6ae1627e9f1615a6e026180cd275f411c3513987411971b7db074c6",
+     "bytes": 57207,
+     "seconds": 13
+    },
+    {
+     "id": "hicaz-istasyonu",
+     "text_sha256": "6e7ad456b953e38be10bbc04020aa1ea0c0c58bf96fc406c8609d41d0e9aefb9",
+     "url": "mekanlar/e7474a63def389df.mp3",
+     "sha256": "e7474a63def389df811791ae07c5b303a5567be43fa6c4175b621d264c111418",
+     "bytes": 105495,
+     "seconds": 25
+    },
+    {
+     "id": "secde-mescidi",
+     "text_sha256": "1c16c976535063c1e82f1663072b1b6681852f140009d8d5a794d630a55e0826",
+     "url": "mekanlar/9003bdaa2aeb2d88.mp3",
+     "sha256": "9003bdaa2aeb2d8840dac4e684bd0d2e6464e9ddb08721f0a20c32a8cef6846d",
+     "bytes": 169815,
+     "seconds": 41
+    },
+    {
+     "id": "mustarah-mescidi",
+     "text_sha256": "519a8ad10aa454c30103c61b191d6968d2dff2bc899afe07c314698cbf2e97f9",
+     "url": "mekanlar/3387d84f0e646a8c.mp3",
+     "sha256": "3387d84f0e646a8c8beed2dc03b8860e28d50d26170d501cfcdc6864a19eb79e",
+     "bytes": 124311,
+     "seconds": 30
+    },
+    {
+     "id": "seyhayn-mescidi",
+     "text_sha256": "bc4fed3c8176e533df06fb4195eb0884641ca76c0b29537bb1e19f7bdf0d0dfe",
+     "url": "mekanlar/12d78fe73a29e309.mp3",
+     "sha256": "12d78fe73a29e30990c65ce1e3c43d4c23611e933842e767f3997d26ad6bd57b",
+     "bytes": 143799,
+     "seconds": 34
+    },
+    {
+     "id": "beni-haram-mescidi",
+     "text_sha256": "49558d4d3f6152cd681585ce70f0885157582952e89b5e77f8cc7fa798280f7e",
+     "url": "mekanlar/024379a331bf08a0.mp3",
+     "sha256": "024379a331bf08a0c5f8bb7512454d97dd5d417203fbfde64a86f04549717a05",
+     "bytes": 130455,
+     "seconds": 31
+    },
+    {
+     "id": "beni-haram-magarasi",
+     "text_sha256": "1f909948d5138f6817899bef09e52a3e2f22f245f3c3a2c6b2484f54bf5208f1",
+     "url": "mekanlar/3aadef19602882b5.mp3",
+     "sha256": "3aadef19602882b572a64e18acec24e2d85c2773e6bb744600407dac485f0142",
+     "bytes": 115191,
+     "seconds": 27
+    },
+    {
+     "id": "menareteyn-mescidi",
+     "text_sha256": "637066ed66c85e94f38ff72e25740a061c13b3c10516f6b53cab96c177ac855f",
+     "url": "mekanlar/2c82741295d347a9.mp3",
+     "sha256": "2c82741295d347a945d3e20f450df95892e3d9e3fa15e20450b97a6dbb3edb52",
+     "bytes": 99831,
+     "seconds": 23
+    },
+    {
+     "id": "fetih-mescidi",
+     "text_sha256": "b1701645f6483db7e5e77653b7d495337b65cde7a2def7385b4b13d6224d0d98",
+     "url": "mekanlar/0a92a9a3c6fc25f3.mp3",
+     "sha256": "0a92a9a3c6fc25f386110be80b4e9c6553e6b00dd24ce1c269958d8a1246f065",
+     "bytes": 128343,
+     "seconds": 31
+    },
+    {
+     "id": "anberiye-mescidi",
+     "text_sha256": "fd226fda082736db8d63856b17e46142f9e69fe1956b36e9c841cd314075dbad",
+     "url": "mekanlar/8fc644b8f6a15b8e.mp3",
+     "sha256": "8fc644b8f6a15b8efcc5e9449dcb5d27e8f6414ff701a726d3d1600d3bea4649",
+     "bytes": 73239,
+     "seconds": 17
+    },
+    {
+     "id": "izk-kuyusu",
+     "text_sha256": "a69384bde86b23d0c26126f51212459ea80f9e02e267d0d7e686e170c2073c26",
+     "url": "mekanlar/3201b1924233f808.mp3",
+     "sha256": "3201b1924233f8088e91ff13fafd261a437a6814274ec6808b1146a663279f5e",
+     "bytes": 104535,
+     "seconds": 25
+    },
+    {
+     "id": "ihn-kuyusu",
+     "text_sha256": "b49168c759551cc495a91c9cc644161cac19098da6c6f01a1ed2e38a25159c53",
+     "url": "mekanlar/a2c9951010d2c43f.mp3",
+     "sha256": "a2c9951010d2c43f70ac9267518a8cdc4dd9c0bdc7bd013c6f764058f2a6c084",
+     "bytes": 126231,
+     "seconds": 30
+    },
+    {
+     "id": "huceym-kuyusu",
+     "text_sha256": "3311aba5415f3497f9f78492feebf8f5bcf33e37c134e7122e9e881afec791e5",
+     "url": "mekanlar/a8b2b5d4379f7b49.mp3",
+     "sha256": "a8b2b5d4379f7b4966013ef046811d417f73b0c26b898549aacd9d3fe2ec66a2",
+     "bytes": 122775,
+     "seconds": 29
+    },
+    {
+     "id": "rume-kuyusu",
+     "text_sha256": "12378b272ed4609dbf55e0092296737db1caa5466a71e86c8122cb0ea9938b88",
+     "url": "mekanlar/48b2bed162b099e5.mp3",
+     "sha256": "48b2bed162b099e5cc4ca7f68a0f59071dcea2663ac7c27c63810d5785dd0a0b",
+     "bytes": 119223,
+     "seconds": 28
+    },
+    {
+     "id": "kuba-kalesi",
+     "text_sha256": "bbb5cff6edaaf66d1eb09cbde45d2d092c5e83c3bb7cfd04e8110c027b38ceec",
+     "url": "mekanlar/9ef981436e9f886d.mp3",
+     "sha256": "9ef981436e9f886df134cdc3c6918ff39394304ad60900212f4a55248811eea3",
+     "bytes": 103575,
+     "seconds": 24
+    },
+    {
+     "id": "sakife",
+     "text_sha256": "193a58ee9ab9967ee9ca818b08d00a2e901c4eb07fd6723bc836525a6b4c5a63",
+     "url": "mekanlar/78f825bb57f2a5aa.mp3",
+     "sha256": "78f825bb57f2a5aa68296300e1941f8b71c2d328f9e02a779209e44383348b94",
+     "bytes": 80247,
+     "seconds": 19
+    },
+    {
+     "id": "menaha",
+     "text_sha256": "f1a53cba918ea960f7276f398e407abe3e0e45ae46d0bb2e507c63cef4a23bc0",
+     "url": "mekanlar/2060931a44931dec.mp3",
+     "sha256": "2060931a44931dec6743350d40eb7ac65c271ec9a29708946f99d48a3b197abc",
+     "bytes": 96567,
+     "seconds": 23
+    },
+    {
+     "id": "uhud-dagi",
+     "text_sha256": "d7ec5a64540c9593c4b0f65a40bc1e45104408b6c3f5975356a62d1ce89c730f",
+     "url": "mekanlar/b3c2f9346b6b7cd5.mp3",
+     "sha256": "b3c2f9346b6b7cd54d7b1537c713f2a8b750b646d73f0d9d2e92ee4ac8e6564e",
+     "bytes": 78231,
+     "seconds": 18
+    },
+    {
+     "id": "sel-dagi",
+     "text_sha256": "935337fe33b39bf82435e9bd006e99bdeffd1fcf5cf7ab8c2fadb6ef5bca52c4",
+     "url": "mekanlar/ce82a28a0f2dcecb.mp3",
+     "sha256": "ce82a28a0f2dcecbcbf60974a2ee535a798b61a37f48968d775755bf62d19a6f",
+     "bytes": 71607,
+     "seconds": 16
+    },
+    {
+     "id": "ayr-dagi",
+     "text_sha256": "50a786830a5238945397109cb2c100bd4b6804948ce04449fbca002869af9e81",
+     "url": "mekanlar/bddd9588b45f3647.mp3",
+     "sha256": "bddd9588b45f364739e1b930da0675f86e42c482cd61e1fb8949b965d6a17277",
+     "bytes": 60663,
+     "seconds": 14
+    },
+    {
+     "id": "sevr-dagi-medine",
+     "text_sha256": "8df2fa8c22f4dd820d1fc69b6370f8abc4f69b19706a2d915c53068b5f9178e7",
+     "url": "mekanlar/42f0b729d01d6b73.mp3",
+     "sha256": "42f0b729d01d6b733ae010b8df09012f8caa42ab0cc9f0fd4d7adb271b684dba",
+     "bytes": 89751,
+     "seconds": 21
+    },
+    {
+     "id": "uyun-kalesi",
+     "text_sha256": "88b395b122110b72c3ee49aadb88b1c2a1269b2c728506a09f551f2163d216ac",
+     "url": "mekanlar/d5469137a7e22d47.mp3",
+     "sha256": "d5469137a7e22d47301296a29b222d1b676ffa972db169cbe8a050b393bc531a",
+     "bytes": 76791,
+     "seconds": 18
+    },
+    {
+     "id": "uhud-kalesi",
+     "text_sha256": "0437e685cef1afd987e836fde2052cd9ae52ca200bc686b3ac6b83613970e82b",
+     "url": "mekanlar/25b690e60f5614fc.mp3",
+     "sha256": "25b690e60f5614fc04b0741ee8f2bef908a32b897ac43f4d1811d055a7278fd2",
+     "bytes": 89943,
+     "seconds": 21
+    },
+    {
+     "id": "kab-hisari",
+     "text_sha256": "a5a85c001f8ae069a90081a3797d7a18d62d1476e22c0b9d6cfbd82083e2549d",
+     "url": "mekanlar/4a2e8b314f4479d1.mp3",
+     "sha256": "4a2e8b314f4479d100ae31d39864c2047c58bf1b2f658d10d609638ad88818c1",
+     "bytes": 131799,
+     "seconds": 31
+    },
+    {
+     "id": "beni-vakif-hisari",
+     "text_sha256": "f2a1ba39765201ceaac69b9498116a19ec0ae7bff774970d814b7e331211ded9",
+     "url": "mekanlar/21f01d2e6e649908.mp3",
+     "sha256": "21f01d2e6e649908e9e08203e14568ae86b9ff16e866a6075606d8592fdb5204",
+     "bytes": 115671,
+     "seconds": 27
+    },
+    {
+     "id": "dahyan-kulesi",
+     "text_sha256": "0bd7bbfc02b7fd1f20a7fac40db802df62592b5afeb6e64a70dd8d99ecfe61de",
+     "url": "mekanlar/65e6e1c3348cd06c.mp3",
+     "sha256": "65e6e1c3348cd06c15ffc6db2b03bca932574b2c32dfcf354773888699ef6982",
+     "bytes": 81687,
+     "seconds": 19
+    },
+    {
+     "id": "said-kasri",
+     "text_sha256": "f828a1e96a1bfc0b633bcaba8fe449efa51807fc5badfdcb12ec62a91a9d480a",
+     "url": "mekanlar/da61a76966731697.mp3",
+     "sha256": "da61a76966731697fa780bf4cf56aa21a46cfe56fba56b88738412193e3c5f5c",
+     "bytes": 121239,
+     "seconds": 29
+    },
+    {
+     "id": "mesrebe",
+     "text_sha256": "4ad54b16c4ec07fcb31a48771bc8a43c8dfc4700a60d5d2d8ca6965b45c81909",
+     "url": "mekanlar/c76a5e110d3d8f5c.mp3",
+     "sha256": "c76a5e110d3d8f5c54123b7434836b8d2d98a5884bf8d1d252445b67c562a0ad",
+     "bytes": 131607,
+     "seconds": 31
+    },
+    {
+     "id": "seyyidussuheda-camii",
+     "text_sha256": "44a23acdff05c8e1f7f02f763e72f87680027bef7866bd0aa42df662c6bdd0d1",
+     "url": "mekanlar/b52151455bb7fd58.mp3",
+     "sha256": "b52151455bb7fd58f04540c18428d325bd1930c526129d98f8b13c37ece91955",
+     "bytes": 85143,
+     "seconds": 20
+    },
+    {
+     "id": "cemmavat",
+     "text_sha256": "7a4d6777bf13bcde8ac25db6a717beb9ed242b307289c39ac0cd258a9607383a",
+     "url": "mekanlar/202698318b1a18fc.mp3",
+     "sha256": "202698318b1a18fca1f7cd43fc05bc71b021405ee243d812822baa6a651a9f06",
+     "bytes": 95031,
+     "seconds": 22
+    },
+    {
+     "id": "beni-ubeyd-dagi",
+     "text_sha256": "21ff9d92520b9b5fd5cc51d199424fe5bfd77505beebe3fcab920f9ddc596693",
+     "url": "mekanlar/94c0c63fcb3f4a7d.mp3",
+     "sha256": "94c0c63fcb3f4a7d03220c0950bb47f84bed643b5ae959e97dec41001e4e1c24",
+     "bytes": 64311,
+     "seconds": 15
+    },
+    {
+     "id": "meskebe",
+     "text_sha256": "50db61455b5f1b1a43603ab59c0d3a1a27c55841711d576519acc33bfa8a5407",
+     "url": "mekanlar/207f0426c5b1ced5.mp3",
+     "sha256": "207f0426c5b1ced59872923aa0ea5f3dd6952facc1e02eb345d5f888aad6facd",
+     "bytes": 72951,
+     "seconds": 17
+    },
+    {
+     "id": "urve-kalesi",
+     "text_sha256": "b6bbd4c1bf21d892e6828f46c57292f6af7870beaa7a6b3f3753162a4d4b98e1",
+     "url": "mekanlar/d7489bde8c6f3e22.mp3",
+     "sha256": "d7489bde8c6f3e221cccb67c95b5a780e5070e0a4235ca742eefaa975dfeca0d",
+     "bytes": 99831,
+     "seconds": 23
+    },
+    {
+     "id": "hanak-baraji",
+     "text_sha256": "8bb6997516bfaeb445f5a7f4c0597f1010dd2f122074a83200609bac9b5bb91e",
+     "url": "mekanlar/2964958636a4127d.mp3",
+     "sha256": "2964958636a4127d188cea13a920e081e878927bf9c9e3d53aade60debba35bd",
+     "bytes": 128535,
+     "seconds": 31
+    },
+    {
+     "id": "hamraulesed",
+     "text_sha256": "2f573fc8f1d7d20e69b123712c0fb3fa44b638fa5c8000ad8841d40a91772d36",
+     "url": "mekanlar/0ed4b7bbe3619f79.mp3",
+     "sha256": "0ed4b7bbe3619f7983e324d9ebf3ea56a6470228f9276c5514e23d953e70c90e",
+     "bytes": 132663,
+     "seconds": 32
+    },
+    {
+     "id": "ranuna-seddi",
+     "text_sha256": "fb7f35c4905b441c6b539003e2d75ab406bf05080f614c955bbc915a81c406b3",
+     "url": "mekanlar/6864b243f4fc903a.mp3",
+     "sha256": "6864b243f4fc903a57aeb96683df27eb6d99d846c761a21e93dcc0b189941ef3",
+     "bytes": 119223,
+     "seconds": 28
+    },
+    {
+     "id": "revha-kuyusu",
+     "text_sha256": "203112fce6be480fb8b2f039972af29a878c5efbeb84aef593ce495f91662e1f",
+     "url": "mekanlar/14dc6de028e0feb5.mp3",
+     "sha256": "14dc6de028e0feb58c206a889343ec04db174bead9f785a1e08eeb3effb7acd2",
+     "bytes": 115959,
+     "seconds": 27
+    },
+    {
+     "id": "mescid-i-haram",
+     "text_sha256": "34bc2f215eb8636a99244df26c7131b5e04f90e61055f8cfe36f5ce0f4d1b6f0",
+     "url": "mekanlar/16f88a767ff81b90.mp3",
+     "sha256": "16f88a767ff81b90a5390768c7251f64cd866993dfaba155ed34904e3d780e7c",
+     "bytes": 136983,
+     "seconds": 33
+    },
+    {
+     "id": "safa-merve",
+     "text_sha256": "ad1c0aa65415cdb0bf8760db2c73945355a8855ecaa84416f43b68a279ca6912",
+     "url": "mekanlar/724aca163f9720dc.mp3",
+     "sha256": "724aca163f9720dcf20281c3069164a8eef0ce77ac239b8ae48bc0655974109f",
+     "bytes": 113367,
+     "seconds": 27
+    },
+    {
+     "id": "hira",
+     "text_sha256": "9ac927a86904ae4aaae43f698f179e7570e71420daf335c0644a407dffee99f2",
+     "url": "mekanlar/983361be975a83df.mp3",
+     "sha256": "983361be975a83dfc87bfe2c76ae8da3ed6a39372673050a57f5a973b3fd7274",
+     "bytes": 86775,
+     "seconds": 20
+    },
+    {
+     "id": "sevr",
+     "text_sha256": "661e76b3cec53eac6233227064214f6740f4bfcd3e8ba6c6fba4068451da3065",
+     "url": "mekanlar/ac224d80bbddbb37.mp3",
+     "sha256": "ac224d80bbddbb378aa9569ed47c0fd7850bb2ada0c5bc75f73a93672bdef3f7",
+     "bytes": 157527,
+     "seconds": 38
+    },
+    {
+     "id": "arafat",
+     "text_sha256": "e3e757417dabb37bf23f3a0a65bc104d1f9097592a7cbef2ec87ed0a22375c44",
+     "url": "mekanlar/601ff82fdb752199.mp3",
+     "sha256": "601ff82fdb75219923df14a22c64d08585ef30cbcf71aaf5ee19bc1d06dd0bfe",
+     "bytes": 78327,
+     "seconds": 18
+    },
+    {
+     "id": "mevlid",
+     "text_sha256": "e12c0efff6d888bf46e102275076d8329e33a5a7f27935ccc2b784e451b096eb",
+     "url": "mekanlar/b00c4d7f31b5462f.mp3",
+     "sha256": "b00c4d7f31b5462feba6141ca082eda70e03026a02c6cddeb1e195ee64e4cecb",
+     "bytes": 70839,
+     "seconds": 16
+    },
+    {
+     "id": "mualla",
+     "text_sha256": "2522536bf29b36d0230d5a947f4f5b3182749513fad808376fa6561cf10c592e",
+     "url": "mekanlar/ccb663aff45cf3fb.mp3",
+     "sha256": "ccb663aff45cf3fb7fe4215e29620933531d38086b18e241fe4729b43386b51d",
+     "bytes": 49143,
+     "seconds": 11
+    },
+    {
+     "id": "muzdelife",
+     "text_sha256": "838685e40b483f07c5962d4bd5e68cfb02783cbd2c5a65cfb4a941441786b896",
+     "url": "mekanlar/834f036234e41d58.mp3",
+     "sha256": "834f036234e41d588614c0b0d8c8ba16ea95191fca046056b8c255ad5f1acca2",
+     "bytes": 71895,
+     "seconds": 16
+    },
+    {
+     "id": "mina",
+     "text_sha256": "2580d9656d9f42f08c621e23725188cb72d4c9fad4c52074e6d23e7217c31ab3",
+     "url": "mekanlar/a02be9f380db0b53.mp3",
+     "sha256": "a02be9f380db0b535751edc788bbfa65e90bafadee37fed77c150d55b2861194",
+     "bytes": 57591,
+     "seconds": 13
+    },
+    {
+     "id": "cemerat",
+     "text_sha256": "b411a26c7c7521e296486870dac10c7a78a388cdc2891cce8ccce58301a39705",
+     "url": "mekanlar/9843aeae7c3c6517.mp3",
+     "sha256": "9843aeae7c3c6517f1798bd74a30255e6ad8eb30337ac181e771db1902bc8780",
+     "bytes": 86199,
+     "seconds": 20
+    },
+    {
+     "id": "nemire",
+     "text_sha256": "cfe92067bb7897b543204c99a3e0b303649f0377bd223780318ac4bf058f7ea9",
+     "url": "mekanlar/283a5a8e25fa9e8a.mp3",
+     "sha256": "283a5a8e25fa9e8af836b5d764d8cd0e738223b2954e48b2204572ce0ac22248",
+     "bytes": 65847,
+     "seconds": 15
+    },
+    {
+     "id": "tenim",
+     "text_sha256": "c3e59e4e775a1d92fc8be507dbbbd709b4a6bded777fcb54cc261af62a87898a",
+     "url": "mekanlar/b97ee8758e178294.mp3",
+     "sha256": "b97ee8758e17829428ad1633105fab5d846f20c1673aadfe708f748969cb962a",
+     "bytes": 116631,
+     "seconds": 28
+    },
+    {
+     "id": "beya-mescidi",
+     "text_sha256": "264e5fc58c38e2e4fb5ab1bced13f67236ecd815df5fc3d553be5f38de241f75",
+     "url": "mekanlar/ad1454286d9eb5cd.mp3",
+     "sha256": "ad1454286d9eb5cd7d1b3a845c40107f09178c163241054290dd7bfd01781414",
+     "bytes": 104631,
+     "seconds": 25
+    },
+    {
+     "id": "cin-mescidi",
+     "text_sha256": "f800acdd5f9d75537f32e78d694b7c616bad0e9a4e55be5872cd08fa42fd98fd",
+     "url": "mekanlar/d2c1ab6cbb1e0dca.mp3",
+     "sha256": "d2c1ab6cbb1e0dca85412ae3dcedb1bfed5a4ede7043497915d3ac68ad3761fd",
+     "bytes": 185367,
+     "seconds": 45
+    },
+    {
+     "id": "hayf-mescidi",
+     "text_sha256": "9700beb1dba487b514403e4e310cc7e5ef634a66d2899b7022c1f023fd096994",
+     "url": "mekanlar/1530b97759bc7f70.mp3",
+     "sha256": "1530b97759bc7f702717df5f6c26f0737fd7bb02aeeb2dffaec88aacac5716eb",
+     "bytes": 94071,
+     "seconds": 22
+    },
+    {
+     "id": "cirane",
+     "text_sha256": "82fcce18146b5b4bd93a78b8c325b41f5673fc1199d1a289ee91ce19f9066db8",
+     "url": "mekanlar/c3bff39c0a18aaf2.mp3",
+     "sha256": "c3bff39c0a18aaf2e3659675cd905592cfd7f2086abca6f01afb794502ed2a8a",
+     "bytes": 125175,
+     "seconds": 30
+    },
+    {
+     "id": "hudeybiye",
+     "text_sha256": "aacd23a4078efcdc6a1e03bb43b93b86fc826bd471a437aba5ecb828993ebeb8",
+     "url": "mekanlar/fd949f7d0775eb3e.mp3",
+     "sha256": "fd949f7d0775eb3eb7c92a36095650ece68cf205951e08e1f74c4effa856289a",
+     "bytes": 114423,
+     "seconds": 27
+    },
+    {
+     "id": "icabe-mescidi-mekke",
+     "text_sha256": "12583ba84d33dfe651f0a64bee9832bd03170df83abba4fd475d98b2589ab4b1",
+     "url": "mekanlar/176931a34e4994c1.mp3",
+     "sha256": "176931a34e4994c1424e434b4926a2719f483f070b996fdff827f40059820a96",
+     "bytes": 134391,
+     "seconds": 32
+    },
+    {
+     "id": "tuva-kuyusu",
+     "text_sha256": "155c6492b8a1f68fb737218e5ddc4c3e5eedd9e91b1aaa422b47f4b1519a9624",
+     "url": "mekanlar/5c2a830e2f5a450c.mp3",
+     "sha256": "5c2a830e2f5a450c07787beb20690efb3774a436ad52bb388b9460ba04121617",
+     "bytes": 112887,
+     "seconds": 27
+    },
+    {
+     "id": "ayni-zubeyde",
+     "text_sha256": "0f1cb062596a31ef19fc06a3e057d9918a49797bc375024f12245d86fdf332ae",
+     "url": "mekanlar/a46d2ab28b8e513e.mp3",
+     "sha256": "a46d2ab28b8e513ebc5aeb23c8eee428a3efb2a87ca46f901cf034a7ea1f37cc",
+     "bytes": 96183,
+     "seconds": 23
+    },
+    {
+     "id": "meymune-kabri",
+     "text_sha256": "dadb8a533cfdb62ba509d23521568ce0e7866600757afff6e975010383d5739c",
+     "url": "mekanlar/74e4a21ae8a20878.mp3",
+     "sha256": "74e4a21ae8a20878bb9d03f470a3ef897f06ce43d76006245669b321f7f42b16",
+     "bytes": 103287,
+     "seconds": 24
+    },
+    {
+     "id": "fetih-mescidi-cumum",
+     "text_sha256": "eecca927fd561a583b16c5c99dc54c4cf535c611d848a11b2a3429201d640bd9",
+     "url": "mekanlar/184bfe7d6f9293e0.mp3",
+     "sha256": "184bfe7d6f9293e0211baa77275fc57ab64382c7794d239405386f5f3d7b61c0",
+     "bytes": 93495,
+     "seconds": 22
     }
    ]
   }
