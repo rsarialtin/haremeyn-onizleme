@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261227083548",
+ "version": "20261227121545",
  "lang": "tr",
  "sections": [
   {
@@ -2603,6 +2603,943 @@
      "sha256": "184bfe7d6f9293e0211baa77275fc57ab64382c7794d239405386f5f3d7b61c0",
      "bytes": 93495,
      "seconds": 22
+    }
+   ]
+  },
+  {
+   "id": "donemler",
+   "title": "Dönemler ve Mescidler",
+   "total_texts": 116,
+   "bytes": 10648620,
+   "seconds": 2484,
+   "files": [
+    {
+     "id": "mescid-nebevi-arsa",
+     "text_sha256": "2c88c001638426bbe02acebac32ff86e4cc90341862a76b7a146694cb48d9b34",
+     "url": "donemler/9581f54bfbe27177.mp3",
+     "sha256": "9581f54bfbe27177bedf58affd63096aeb21052edf0ef5cccc875a6ea5402117",
+     "bytes": 114999,
+     "seconds": 27
+    },
+    {
+     "id": "mescid-nebevi-ilk",
+     "text_sha256": "883c63ef35a665d3ea49f1fc41dc465c20ad17a44f04013b189adca4a030e69c",
+     "url": "donemler/bee6c832daa547b4.mp3",
+     "sha256": "bee6c832daa547b453048083aab30585deb8f7189564977568730e5afb554af0",
+     "bytes": 96471,
+     "seconds": 23
+    },
+    {
+     "id": "mescid-nebevi-hayber",
+     "text_sha256": "2f190a5d96fe4e2d1f6fc5c30ae726a74aa572d95cc53ea72c32c1ad01197951",
+     "url": "donemler/972df929dbb03167.mp3",
+     "sha256": "972df929dbb0316795a9d31817c45f4fb5e4f9323e1168a30ed784d9d51a3867",
+     "bytes": 72567,
+     "seconds": 17
+    },
+    {
+     "id": "mescid-nebevi-rasid",
+     "text_sha256": "17ee1d7fca60278d7509ff44a7baf2ec2e54934389a56b044b6e7b3f0e44b823",
+     "url": "donemler/76979001b453e60b.mp3",
+     "sha256": "76979001b453e60b2d6e916017d36156b57527185ccf89f45d6e491cb69f77e0",
+     "bytes": 89655,
+     "seconds": 21
+    },
+    {
+     "id": "mescid-nebevi-velid",
+     "text_sha256": "113d5e1e8fa06c68b458fccd62cf6db34fc96e14bb19b905a61f82ff78596db6",
+     "url": "donemler/778570e8de271d57.mp3",
+     "sha256": "778570e8de271d57fcf861c0ae5bc05406ae0e41d009acf5dc4db4e574291571",
+     "bytes": 89463,
+     "seconds": 21
+    },
+    {
+     "id": "mescid-nebevi-mehdi",
+     "text_sha256": "3be525aa9fc2bfcf050f1fddfee1b9a94892db4808d42ce90865ab48ba27d528",
+     "url": "donemler/8f6298db5c64b033.mp3",
+     "sha256": "8f6298db5c64b033a38a913b10967177fad5c46de8869cf9ad459ddf022d0f9c",
+     "bytes": 38775,
+     "seconds": 8
+    },
+    {
+     "id": "mescid-nebevi-kubbe",
+     "text_sha256": "a163e726c4e51bd9f6178ed876571f08a7409a1ef756cb408029c093e1516d24",
+     "url": "donemler/737e39f74e82bd1b.mp3",
+     "sha256": "737e39f74e82bd1b3a8a938003a2611c11f44adc92a247aba254e07fc0851f56",
+     "bytes": 74295,
+     "seconds": 17
+    },
+    {
+     "id": "mescid-nebevi-kayitbay",
+     "text_sha256": "aa93bd8cec42a7dead2b78cb974c8bef01f2e62cb5cc6cbf986b3a765526d8bb",
+     "url": "donemler/fda49ae38a89d618.mp3",
+     "sha256": "fda49ae38a89d618d856d902f99656c84672969447f6dd17f668d0eb2416b35f",
+     "bytes": 94263,
+     "seconds": 22
+    },
+    {
+     "id": "mescid-nebevi-osmanli",
+     "text_sha256": "85365121d2a99486022d02f0ec488358ecbd453dcd9c2d58a5143d8eab9735c2",
+     "url": "donemler/ed6c04d555416707.mp3",
+     "sha256": "ed6c04d5554167072cadbea175098124e435fccb52b8490085add0da9e8883cd",
+     "bytes": 116439,
+     "seconds": 28
+    },
+    {
+     "id": "mescid-nebevi-suudi1",
+     "text_sha256": "72a5f8e83811a7bdc4087363916ac00d1a4ae05477e9238664d3737bb7532d10",
+     "url": "donemler/bfcf5501299a1c0d.mp3",
+     "sha256": "bfcf5501299a1c0de4ead03598a6e9db2593d7d14075dd1de8fb3e759918709c",
+     "bytes": 42039,
+     "seconds": 9
+    },
+    {
+     "id": "mescid-nebevi-bugun",
+     "text_sha256": "a2ce7d2d26cee8c95bc848efd80a71857cc4398db3a2459dc636d1a7c86b8dc3",
+     "url": "donemler/7ce5ba8f1d87d353.mp3",
+     "sha256": "7ce5ba8f1d87d3538565214814e2f7069b54ef483af296b0ee430728adc28ede",
+     "bytes": 112791,
+     "seconds": 27
+    },
+    {
+     "id": "mescid-haram-ibrahim",
+     "text_sha256": "d0c98126730166e1c9c03c0f13a0d0344ab00aac9b2932548dcb7403c8669d64",
+     "url": "donemler/663e6a1a231eab49.mp3",
+     "sha256": "663e6a1a231eab495ec947a4b43deeeb34aaa3791e0110b65c2e28f8f0a8e802",
+     "bytes": 63735,
+     "seconds": 14
+    },
+    {
+     "id": "mescid-haram-kureys",
+     "text_sha256": "fb87061da7168b085e8dbb7c0443487e346db5d4ce86eb0d484a262595812a15",
+     "url": "donemler/1b3b8f632b1f7905.mp3",
+     "sha256": "1b3b8f632b1f79053c6519f0361926140881e6f50439107ed66f8b53bde5697d",
+     "bytes": 96183,
+     "seconds": 23
+    },
+    {
+     "id": "mescid-haram-omer",
+     "text_sha256": "7b7c4b1b6d310b079cbf18ebc5c7c87d55ff408448b31f49d6f52a209f6abd6b",
+     "url": "donemler/b90c6c1e8a2736d4.mp3",
+     "sha256": "b90c6c1e8a2736d46dfbe2ba244fdbfd99cb42f299631439f7eb5cc996246e8a",
+     "bytes": 87447,
+     "seconds": 20
+    },
+    {
+     "id": "mescid-haram-osman",
+     "text_sha256": "c39af17ad5e7f11ad307d416fa77767d7383f8fab9baf823d5065f39ed24eac6",
+     "url": "donemler/c33ca30a01c8a563.mp3",
+     "sha256": "c33ca30a01c8a56355a8a48825bb8348dfc5d06c1e6c68df3bf2fdd35832b407",
+     "bytes": 85527,
+     "seconds": 20
+    },
+    {
+     "id": "mescid-haram-velid",
+     "text_sha256": "c300e5e757eabaf373140d5943a081054495335991e0e9f52ba028978a652092",
+     "url": "donemler/6202d6deb372ebdf.mp3",
+     "sha256": "6202d6deb372ebdf5155dcac588b2fc9651bdaa1b7ceb794430ce508b749f137",
+     "bytes": 177111,
+     "seconds": 43
+    },
+    {
+     "id": "mescid-haram-mansur",
+     "text_sha256": "68295b72ae5d86fb5fc772babad781d2e24199183f3a7f081c732e68c6e2caf2",
+     "url": "donemler/488f3ba17bea60dc.mp3",
+     "sha256": "488f3ba17bea60dcb9c169314c9d354f168cc603178fb06be72c3b0e68d52d8c",
+     "bytes": 86391,
+     "seconds": 20
+    },
+    {
+     "id": "mescid-haram-mehdi",
+     "text_sha256": "80c4bdbfccf910248a727b10a9c8e3a50d0995d0790f2c6a177f009981bc434d",
+     "url": "donemler/9cfd9c1878e35a1e.mp3",
+     "sha256": "9cfd9c1878e35a1e7b748ed87d703db773313afb60f0d4a97b422a3bfc40567d",
+     "bytes": 129399,
+     "seconds": 31
+    },
+    {
+     "id": "mescid-haram-ekler",
+     "text_sha256": "ed588f094ff08bcce10ca233cf1e550f516f91fa4943d2c95defe77107714b0f",
+     "url": "donemler/20b476f8f045d905.mp3",
+     "sha256": "20b476f8f045d905242134701c86ade4fcd791402a7fdae3df80ed6fd24b0fcf",
+     "bytes": 154263,
+     "seconds": 37
+    },
+    {
+     "id": "mescid-haram-osmanli",
+     "text_sha256": "f69c2647124801697a9d905a2a1401f78d4ef28c70bf2bc1f6a04b170ca55a4d",
+     "url": "donemler/1aafb853da718a2d.mp3",
+     "sha256": "1aafb853da718a2da06ab7b10290ef7bf9a7f269180b404431bcc9b8b66695e1",
+     "bytes": 98199,
+     "seconds": 23
+    },
+    {
+     "id": "mescid-haram-birinci",
+     "text_sha256": "be3755f6c907c28ea4909fc8785bc650ea575a22eada3aa561629ba243fc66d6",
+     "url": "donemler/a9db2cd5165f5fff.mp3",
+     "sha256": "a9db2cd5165f5fff52ddee4c49f1ff51b960a1f296db17effa994333abff798d",
+     "bytes": 71607,
+     "seconds": 16
+    },
+    {
+     "id": "mescid-haram-fahd",
+     "text_sha256": "986ddea9f465a3c7a174f6c203c3c82084453fff0e312666ab20414f028d2246",
+     "url": "donemler/139d8eb4471c2030.mp3",
+     "sha256": "139d8eb4471c20308d9862202c9495f5e7e8076fc9fec42a2fd47590fe9ce482",
+     "bytes": 59031,
+     "seconds": 13
+    },
+    {
+     "id": "mescid-haram-ucuncu",
+     "text_sha256": "bf6d97e86fc1ac7ef52f37c3f37ccfe8614bc9d650cfcf1cc4380d7bece6710e",
+     "url": "donemler/cd19b9aa0229e397.mp3",
+     "sha256": "cd19b9aa0229e397b326846cfe597fafeb63208e0eff6868f6c367238d317ead",
+     "bytes": 72087,
+     "seconds": 17
+    },
+    {
+     "id": "ravza-nebevi",
+     "text_sha256": "320f66cbb553bbabb6d2ca5be447cbba8d7d66372ee4b7dedaf2c4bd65b35c30",
+     "url": "donemler/91796988dcffbcd3.mp3",
+     "sha256": "91796988dcffbcd3b65073abb10d39732c54468999839113d77395b16e30b0c6",
+     "bytes": 130551,
+     "seconds": 31
+    },
+    {
+     "id": "ravza-defin",
+     "text_sha256": "ae4f6443f326f28b1760771793e9e18e914d742e318a5ab0b472a335dc30c0b1",
+     "url": "donemler/9f93eb4bcb206e02.mp3",
+     "sha256": "9f93eb4bcb206e025f12ba4c3c279b754451e7e67a5cfd6c92aa0332cf81c9ad",
+     "bytes": 81591,
+     "seconds": 19
+    },
+    {
+     "id": "ravza-emevi",
+     "text_sha256": "4ac1864bb1e19c26f7a60492ffa1b2b5407b66073fc80b397201575c9ef4abc4",
+     "url": "donemler/ef6abef8536253f4.mp3",
+     "sha256": "ef6abef8536253f4f45d5f0dd14ca6fa43e3d3abd81a9a0d572733179b1e2e67",
+     "bytes": 90711,
+     "seconds": 21
+    },
+    {
+     "id": "ravza-abbasi",
+     "text_sha256": "35c2c940117692170bcc1c4370e2fdac2272997e88a839bdc5dc96a16e65ab3a",
+     "url": "donemler/0c154ec389d495ce.mp3",
+     "sha256": "0c154ec389d495cef278dfd2880a7fdb5a65c946a72b2f4dd6295d53097d2f20",
+     "bytes": 70839,
+     "seconds": 16
+    },
+    {
+     "id": "ravza-memluk",
+     "text_sha256": "3dac9cafa8ead434cfc317e3ad05b6e53711cefbe70480fe18141efdbf4ecc24",
+     "url": "donemler/848e094819d46021.mp3",
+     "sha256": "848e094819d46021dede82c088aaf6f366692b52d8f18e1b6b5eb32e67f7fa16",
+     "bytes": 123735,
+     "seconds": 29
+    },
+    {
+     "id": "ravza-osmanli",
+     "text_sha256": "84889f12e255709a1f619d654f7fcdbce1fb1d1ce39189ba9b77f3d8c39bd621",
+     "url": "donemler/0af5ad079d35fe9d.mp3",
+     "sha256": "0af5ad079d35fe9d68fec1fd62441261370673ee765f4ef08f63f570548ca394",
+     "bytes": 90711,
+     "seconds": 21
+    },
+    {
+     "id": "ravza-bugun",
+     "text_sha256": "ca5be3e7031f0eb89fefb74705b9b8c036fdc22def700795ba322ec8f021f612",
+     "url": "donemler/1428dc0f5a129e88.mp3",
+     "sha256": "1428dc0f5a129e8857234750e4e0ace7e1c4f486ea6a78ccf510ace5ddb4c545",
+     "bytes": 63063,
+     "seconds": 14
+    },
+    {
+     "id": "kabir-oda",
+     "text_sha256": "4b7c52a3ea332b984c333477f9b9709d91d588be0a30fe037a0e34fe88086e52",
+     "url": "donemler/9f4cda9a6095a864.mp3",
+     "sha256": "9f4cda9a6095a86448405202e337d02d2253e21ffa3e72ffc3464ee75048916b",
+     "bytes": 37527,
+     "seconds": 8
+    },
+    {
+     "id": "kabir-defin",
+     "text_sha256": "9d6941652d343628a51dfa610a7154019721d605944f656e9e3bd88b17201cc0",
+     "url": "donemler/8399927d312a5934.mp3",
+     "sha256": "8399927d312a59345e19606ae7fa5ded16f258a7cbd03da39c417a8bcace4356",
+     "bytes": 38487,
+     "seconds": 8
+    },
+    {
+     "id": "kabir-omer-duvar",
+     "text_sha256": "00d51751d1c7fac9f215337d31517e2044a19b91a2b7c304c6d05c60b4954e89",
+     "url": "donemler/48fc3bf2c95aac6b.mp3",
+     "sha256": "48fc3bf2c95aac6b515be080ffa05889e58dc902732ea549a2ba034cf619b724",
+     "bytes": 48567,
+     "seconds": 11
+    },
+    {
+     "id": "kabir-ara-duvar",
+     "text_sha256": "80abba418fc0e36d04d2a5de28275b3a67ac24bd0076ed42c44eb76b63015ba9",
+     "url": "donemler/7e66780087f737d0.mp3",
+     "sha256": "7e66780087f737d0107f0829a12a1b009c984e223ae0f66d3a51916b31dfd04e",
+     "bytes": 37431,
+     "seconds": 8
+    },
+    {
+     "id": "kabir-beskose",
+     "text_sha256": "64f8d5a2803976dc597615dfdc4ee32dcb4ce4cd978bd5f0eff279d42d7d7d19",
+     "url": "donemler/b2055349505c077d.mp3",
+     "sha256": "b2055349505c077d6f637fbd8830427ff21626d9341ed9c0e297142d11a66965",
+     "bytes": 55671,
+     "seconds": 12
+    },
+    {
+     "id": "kabir-mermer",
+     "text_sha256": "d3705ecef9f69c01ec83f7fafca6e49d7201e293d5311ae6c930d4fd66f54bef",
+     "url": "donemler/6c284e10c03b86cb.mp3",
+     "sha256": "6c284e10c03b86cb0191cbe9d09fad1342a701b89fac3168e81973cc76b29994",
+     "bytes": 72279,
+     "seconds": 17
+    },
+    {
+     "id": "kabir-hendek",
+     "text_sha256": "645ca3dc9c6e1de9192537e46aea509f930b8329f951c6ded4b0320b02180504",
+     "url": "donemler/6a32e766a5580703.mp3",
+     "sha256": "6a32e766a5580703c4b98ab41d6750652c3094fba99e5cbaa83e691af643cd23",
+     "bytes": 52503,
+     "seconds": 12
+    },
+    {
+     "id": "kabir-ortu",
+     "text_sha256": "717f04c7c4172c9d310050e5892f96453f5a05f4c98368f2b8c00fa0e5734243",
+     "url": "donemler/68dc2133504fe767.mp3",
+     "sha256": "68dc2133504fe7677e9d8e4b4abe7e44603e753df89c53b6eca1d9b44f54794a",
+     "bytes": 136407,
+     "seconds": 33
+    },
+    {
+     "id": "kabir-yangin1",
+     "text_sha256": "a6bc39a71f32f1447ca0d37e9d1dcb24607e7486ff9ef527e4cd24eec922ae32",
+     "url": "donemler/4a80f57d1e7cc0b1.mp3",
+     "sha256": "4a80f57d1e7cc0b1420631d11ef5e459dfdd0ee03f27dc5ed0eb978e2015153e",
+     "bytes": 41175,
+     "seconds": 9
+    },
+    {
+     "id": "kabir-maksure",
+     "text_sha256": "78a0a4989ade6d8f79170752b50b3e794e57a6a545efad650d9a9eb877fce031",
+     "url": "donemler/02f478df6577be85.mp3",
+     "sha256": "02f478df6577be85178c5a87dfe507e72addfc6d220e4cce23bac80dd269e3b3",
+     "bytes": 47511,
+     "seconds": 10
+    },
+    {
+     "id": "kabir-kubbe1",
+     "text_sha256": "84342be492cf414e9c903990ae1e488d111a47b3a5dc4c530c42f1ce1bdcb66e",
+     "url": "donemler/0f493e9839ab9ed3.mp3",
+     "sha256": "0f493e9839ab9ed34dae65a5ddee606ee469906d3fd633b7965f509e9d6419a4",
+     "bytes": 40407,
+     "seconds": 9
+    },
+    {
+     "id": "kabir-sebeke",
+     "text_sha256": "8e88278cb3861c781195789caec1ec09c2151e49849c62c9a274c7147d1b81f9",
+     "url": "donemler/6a1015b130bdd25f.mp3",
+     "sha256": "6a1015b130bdd25fa3e8fbf6485d36963b668e653b0cd542f3ea9a6dd843e5ef",
+     "bytes": 27159,
+     "seconds": 5
+    },
+    {
+     "id": "kabir-yenileme",
+     "text_sha256": "70a34b30163f2b34cc9cabb557b9785f7afbabdc73e8593a254783be8e310e17",
+     "url": "donemler/7060d84fc83dde3b.mp3",
+     "sha256": "7060d84fc83dde3bf23a1535671504486636f064fd9da815192231ccfc9e2e2f",
+     "bytes": 28791,
+     "seconds": 6
+    },
+    {
+     "id": "kabir-onarim",
+     "text_sha256": "4184e721cf63eb43828a51931dda6bace2e260515ca14f9b9f24597edcc6de21",
+     "url": "donemler/b24c359472949ef0.mp3",
+     "sha256": "b24c359472949ef098333e03f49f6bebf968d5754b09b2fc10628aaa7a585b9c",
+     "bytes": 118551,
+     "seconds": 28
+    },
+    {
+     "id": "kabir-yangin2",
+     "text_sha256": "990426fc98f5c89e03cc87bc1211167bf562cb5079c2cdadd8487881d9417eb2",
+     "url": "donemler/2b00e3dc0d36e17a.mp3",
+     "sha256": "2b00e3dc0d36e17af74212825356cdeed052771c4521ee084c720b9e31fafe69",
+     "bytes": 46263,
+     "seconds": 10
+    },
+    {
+     "id": "kabir-pirinc",
+     "text_sha256": "0ac50da99d7aa1d995177c083f20a4ab98894ff73cb99462abb7835f63feff46",
+     "url": "donemler/9984553fd7213636.mp3",
+     "sha256": "9984553fd72136367b3b4f1b22167ae800156711033a083ea687c5bc12b9b59d",
+     "bytes": 56247,
+     "seconds": 13
+    },
+    {
+     "id": "kabir-beyaz",
+     "text_sha256": "1435eda82746847875b125c1561b5fb5ef5066a63108f73ab63f320306ccc540",
+     "url": "donemler/ffa0e2fbbf73a461.mp3",
+     "sha256": "ffa0e2fbbf73a461b865b9027788509cc654db93df1dd4fee914b418b7bb7bc9",
+     "bytes": 45015,
+     "seconds": 10
+    },
+    {
+     "id": "kabir-tas",
+     "text_sha256": "e7f5017bfbb433a7436b2558585cdfca9945a8e1659385614e16f25f17ee7fc1",
+     "url": "donemler/58cb4d164db47442.mp3",
+     "sha256": "58cb4d164db47442b9d33506a671083f4cc71d5c1721675897c6768a0c6553a4",
+     "bytes": 26871,
+     "seconds": 5
+    },
+    {
+     "id": "kabir-yesil",
+     "text_sha256": "bd0b2cc4599e2707ab9c68e5920be6385ed836a5caf86053062443b95020301d",
+     "url": "donemler/3ab44149be3e239f.mp3",
+     "sha256": "3ab44149be3e239f0b5b7eb98fd6670c73aa173618dea859d66d989e4d138e83",
+     "bytes": 27927,
+     "seconds": 5
+    },
+    {
+     "id": "kabir-bugun",
+     "text_sha256": "04fbead431ca544bd7b0eb5d4025f1f09ac234fcea9847f651c18dc09a48b972",
+     "url": "donemler/ca7b28c185b49545.mp3",
+     "sha256": "ca7b28c185b49545ac18c23db5ae4800182f074660038c710643f5126ce4401b",
+     "bytes": 39639,
+     "seconds": 8
+    },
+    {
+     "id": "donemler-yesrib",
+     "text_sha256": "2af28add2528bd0d7079e0c176defbb7460204ae528ba42b697d740f07ebb3bb",
+     "url": "donemler/3f5b4c989a70b278.mp3",
+     "sha256": "3f5b4c989a70b2781dac32318a888630c57598fbeb8ca6e96f70d22d0730bfef",
+     "bytes": 220215,
+     "seconds": 54
+    },
+    {
+     "id": "donemler-hicret",
+     "text_sha256": "cefc3d7a3a69d52815d731639f90052af20d75c7819631e80939adc417e981f5",
+     "url": "donemler/d4d4e7ea9914ea3b.mp3",
+     "sha256": "d4d4e7ea9914ea3bc4ac394d5b55560cac57972e8edf101ff1898d26dc35f622",
+     "bytes": 153111,
+     "seconds": 37
+    },
+    {
+     "id": "donemler-hendek",
+     "text_sha256": "d50e64832a5f667d0a9b80be47ad9e0edcbdc28332f77e10fa1243c73b1c9973",
+     "url": "donemler/284b1fe12cc11c1d.mp3",
+     "sha256": "284b1fe12cc11c1d26328a982a07608cca5e05b78835e13b28964ec48825dcd7",
+     "bytes": 124791,
+     "seconds": 30
+    },
+    {
+     "id": "donemler-rasid",
+     "text_sha256": "cf692eaef26268c72eda04e272989243819e02b63e0aff6efebd0e4aafe4eccb",
+     "url": "donemler/00c73518361e9738.mp3",
+     "sha256": "00c73518361e9738b88cfa4895313b7d186b0dfcbc7c0b3a577b36008b624e68",
+     "bytes": 129879,
+     "seconds": 31
+    },
+    {
+     "id": "donemler-emevi",
+     "text_sha256": "55244b376406927372889258e98d44792cf888224720252763e91674607c25e9",
+     "url": "donemler/57b9d7dce0c7a3fb.mp3",
+     "sha256": "57b9d7dce0c7a3fbf89bcbd7c547b0a737d74af90fada7a6dde6fb927011bde1",
+     "bytes": 135351,
+     "seconds": 32
+    },
+    {
+     "id": "donemler-abbasi",
+     "text_sha256": "39f89f5e08b8e9dbb02bf274ef24068e951b4b30fab26dc7dfaad7b8ec3a24cb",
+     "url": "donemler/bbcafde64ceac0f0.mp3",
+     "sha256": "bbcafde64ceac0f02a3ff9f6003fe187ee8eab4b9ac9d9f7236fa1b2931efc99",
+     "bytes": 203895,
+     "seconds": 49
+    },
+    {
+     "id": "donemler-memluk",
+     "text_sha256": "f68a6ae2c1007edd654695533746d4bad5617a578c19a0cb85c445552f12e0ea",
+     "url": "donemler/a75fa4bd32db28a1.mp3",
+     "sha256": "a75fa4bd32db28a1f88c5e481e93e826290cb07d9f5da0dea7fea4c49c3cbe7a",
+     "bytes": 102135,
+     "seconds": 24
+    },
+    {
+     "id": "donemler-osmanli",
+     "text_sha256": "37b85c3dbddbe5024b34d035bd6362671915096bbe2611c847d748a50bd64adc",
+     "url": "donemler/0aef156c1aadeb98.mp3",
+     "sha256": "0aef156c1aadeb98277dc11ffd33137719feb7d88b1878321952d2428b1dc1ad",
+     "bytes": 234519,
+     "seconds": 57
+    },
+    {
+     "id": "donemler-bugun",
+     "text_sha256": "1c92c734c44703f156b577d19b5604914ab678d201f6c988c7c01af68a860d00",
+     "url": "donemler/a7514795ad154f4e.mp3",
+     "sha256": "a7514795ad154f4e3f6ce48c77ee01cd8cd217d9acfe612ee113645b31f9bb2b",
+     "bytes": 115479,
+     "seconds": 27
+    },
+    {
+     "id": "burasi-kuba-mescidi-1",
+     "text_sha256": "8ca1e6a6e03d4ad29c81ffc697ba3fd1800f2bd79d66405e542db718f4d57bf6",
+     "url": "donemler/555ab677d9ca6c7e.mp3",
+     "sha256": "555ab677d9ca6c7e222b659be664278a8e96b09674a2bedbd59c5340439eb88e",
+     "bytes": 64983,
+     "seconds": 15
+    },
+    {
+     "id": "burasi-kuba-mescidi-2",
+     "text_sha256": "883fbf85039a255ff9a9ae41d483aa053512df2cb690b1f70cbde1278f7945eb",
+     "url": "donemler/7115234a7b01cd0d.mp3",
+     "sha256": "7115234a7b01cd0dc524a357b8a26290c72e863dc522d9ec4b04f8b1b5cab360",
+     "bytes": 153591,
+     "seconds": 37
+    },
+    {
+     "id": "burasi-kuba-mescidi-3",
+     "text_sha256": "5b3a87f8906d69d15707812781285c410a85c695e6691db65bbe30f3dca1071f",
+     "url": "donemler/966abab0a7dc1666.mp3",
+     "sha256": "966abab0a7dc16664de2ec5426b89485ee44bd35fc97ddcea235a99c564c260e",
+     "bytes": 35031,
+     "seconds": 7
+    },
+    {
+     "id": "burasi-kuba-mescidi-4",
+     "text_sha256": "38e5e12d4b1e694181550a2a328f6aa284dc4d0625bda862cc4ab65cbdf97527",
+     "url": "donemler/dfdad96d0f587ee2.mp3",
+     "sha256": "dfdad96d0f587ee2b93d56548973674558ed930eea37c7ce696c871a7c8e6d9e",
+     "bytes": 35895,
+     "seconds": 7
+    },
+    {
+     "id": "burasi-kuba-mescidi-5",
+     "text_sha256": "ebcbf7ed7a6132c85221a2740356865a28901a8c3bee3174b2382ff82c578b43",
+     "url": "donemler/ad629dcda5b8179c.mp3",
+     "sha256": "ad629dcda5b8179ca26ea2de72ffe4b29809428c32eb0016d538e18c1a2878a5",
+     "bytes": 68151,
+     "seconds": 16
+    },
+    {
+     "id": "burasi-kuba-mescidi-6",
+     "text_sha256": "40250f2e8df20abd9a16d7d2b823c450d841400a03516937222c2cca78c3b5a4",
+     "url": "donemler/6639a74e07af6540.mp3",
+     "sha256": "6639a74e07af6540745996eb87ce2a723d5284df7c9fbd252fcfb85d3eb3f3c2",
+     "bytes": 97815,
+     "seconds": 23
+    },
+    {
+     "id": "burasi-baki-1",
+     "text_sha256": "5391d4f4f3a631d64b120d3180537c188fe3becddcd29116161310cc2e7c273f",
+     "url": "donemler/effd1fef235d2a79.mp3",
+     "sha256": "effd1fef235d2a79cacd3cb9d7d998a8ed25d7cb65985723e7d389fb4ce2b221",
+     "bytes": 126135,
+     "seconds": 30
+    },
+    {
+     "id": "burasi-baki-2",
+     "text_sha256": "67ff49f1b35b8b08193c8723f68c3a0be443ae05a371a00a945cd406e66d042c",
+     "url": "donemler/421a00b283b112b1.mp3",
+     "sha256": "421a00b283b112b1c5f94385447bd0b262203313927be8682ff2e3fb6c7f759a",
+     "bytes": 97911,
+     "seconds": 23
+    },
+    {
+     "id": "burasi-baki-3",
+     "text_sha256": "c33174a20b6014ed35948cd0da45ec47fa0ccd797b666ed443c1da7df6a2e532",
+     "url": "donemler/91baab23da3a3a87.mp3",
+     "sha256": "91baab23da3a3a872cc004b489901f057cea662f523c829d37c73ace4fce7368",
+     "bytes": 35319,
+     "seconds": 7
+    },
+    {
+     "id": "burasi-baki-4",
+     "text_sha256": "4107adb9baaf8864674f1dbd4d8d620ee40f4fe42553fedc7c0bccf6a5bc1a56",
+     "url": "donemler/2bb3b193cde26ddd.mp3",
+     "sha256": "2bb3b193cde26dddbfd7d8e4eb3d71f89d93153ca9cdb672d5e897f65a5f8010",
+     "bytes": 52119,
+     "seconds": 12
+    },
+    {
+     "id": "burasi-baki-5",
+     "text_sha256": "f8acd8e86381b45ff5bdf9b41d6a0d19be245a6c73af6218a5c8b31f3e7469de",
+     "url": "donemler/443efe6333a18271.mp3",
+     "sha256": "443efe6333a18271d9e8c464b49bf9fb50b8e8b7bbdd8a5864a942dc6a9b01c0",
+     "bytes": 90711,
+     "seconds": 21
+    },
+    {
+     "id": "burasi-baki-6",
+     "text_sha256": "bd0e50eca6f4c1670f3a9a691aeaa4934b95bb4b6de2f7bb918772849315fe33",
+     "url": "donemler/ef4d64674f28a9fa.mp3",
+     "sha256": "ef4d64674f28a9fa0edd6ec5d6620493c412b6a6240e24929860378196e775e5",
+     "bytes": 70743,
+     "seconds": 16
+    },
+    {
+     "id": "burasi-hicaz-istasyonu-1",
+     "text_sha256": "286dbfaa22a527fc744d386b0709710b962cf12e03e38ff3f9ac92063b8bae1a",
+     "url": "donemler/cbf55b908c85cc67.mp3",
+     "sha256": "cbf55b908c85cc6761d97bc672846b97a692ea617ef83a0cd1a10e6c4fab5a67",
+     "bytes": 119799,
+     "seconds": 28
+    },
+    {
+     "id": "burasi-hicaz-istasyonu-2",
+     "text_sha256": "60cb0db8162c92be132524e62c7601161e58e6b31f78797f5766eff7553d2219",
+     "url": "donemler/d4786badeec9ad05.mp3",
+     "sha256": "d4786badeec9ad0505131a34f7cacca27466dd5b3ed6f6889cbb73e589533c66",
+     "bytes": 100023,
+     "seconds": 23
+    },
+    {
+     "id": "burasi-hicaz-istasyonu-3",
+     "text_sha256": "7986e6e29bcf865975577997dbd6902033380478705e95611d8d6bdababc99e5",
+     "url": "donemler/b9d802ce58793afe.mp3",
+     "sha256": "b9d802ce58793afefd02fc4bc78ce8b9c875cb61afa4faf71875efeeb3b5597d",
+     "bytes": 64407,
+     "seconds": 15
+    },
+    {
+     "id": "donemler-mekke-mekke-ibrahim",
+     "text_sha256": "770b6eda22121dc2ecea4ff91fe94df7afac15e2544d131a87cf83402f756815",
+     "url": "donemler/034cbbf64bb52d97.mp3",
+     "sha256": "034cbbf64bb52d976ed6001844e88c4125312db587d89497c165d24abf5946e5",
+     "bytes": 205047,
+     "seconds": 50
+    },
+    {
+     "id": "donemler-mekke-mekke-kusay",
+     "text_sha256": "b23b08cbce426358763a2b58680b3f75d51269a623ab1139cb6aec322182132d",
+     "url": "donemler/b190e500a66befbe.mp3",
+     "sha256": "b190e500a66befbe2350ca04dacdd10f8844dad573c322a8eadb5c0a44c1057a",
+     "bytes": 230967,
+     "seconds": 56
+    },
+    {
+     "id": "donemler-mekke-mekke-nubuvvet",
+     "text_sha256": "d82ad5c06cbf5f9234d94da11b115b9cc9d5ea44635f1d48e2e00efb5aea8bda",
+     "url": "donemler/d5dc4f98069f2141.mp3",
+     "sha256": "d5dc4f98069f2141786dffd3dbdd93ccee426d99c85b6414435fa5b06a0518d4",
+     "bytes": 207255,
+     "seconds": 50
+    },
+    {
+     "id": "donemler-mekke-mekke-fetih",
+     "text_sha256": "40e95dd9c0b9394547fa97ba874130e4eb6e8e3388e3b89ba235f989d97db6ae",
+     "url": "donemler/8e86aef3dcb5e286.mp3",
+     "sha256": "8e86aef3dcb5e2862aa95dfb1cce190954f6139de3297381cb7fe38335bb8579",
+     "bytes": 146679,
+     "seconds": 35
+    },
+    {
+     "id": "donemler-mekke-mekke-emevi",
+     "text_sha256": "0f740aaef310a16ed0e0ed85f9fdda3bc32cdb2fa9059cbe91a869c463d9ea4b",
+     "url": "donemler/b6993571be9f95fd.mp3",
+     "sha256": "b6993571be9f95fdcccd49086970e13c308fadda28cffc1a78fae6c671df628c",
+     "bytes": 209367,
+     "seconds": 51
+    },
+    {
+     "id": "donemler-mekke-mekke-abbasi",
+     "text_sha256": "b10a4fedf854d9180a48f9467b5cd78ebb45c1c8919fbf0dceff8eac39ca8d6a",
+     "url": "donemler/8e9cf2f011995d1c.mp3",
+     "sha256": "8e9cf2f011995d1c6bee8317132b91f31f60ec5f0c8ec0e3da62e80a6e08e5aa",
+     "bytes": 243543,
+     "seconds": 59
+    },
+    {
+     "id": "donemler-mekke-mekke-memluk",
+     "text_sha256": "c541547233a780f128eb874e9e00564928e4e5542d69c958aac1e4e1f1fed5e1",
+     "url": "donemler/abbcc4f623a8b0ff.mp3",
+     "sha256": "abbcc4f623a8b0ff2e06061a43b1cd4cc5119fccf3787f88f1b30b009c40c370",
+     "bytes": 204663,
+     "seconds": 50
+    },
+    {
+     "id": "donemler-mekke-mekke-osmanli",
+     "text_sha256": "630ca2bbf28c0ddb65e2ddfbaaa56cf0d5d98093469ce3e62057251e5fd698fc",
+     "url": "donemler/eeaa7ed13f3363d7.mp3",
+     "sha256": "eeaa7ed13f3363d71e697dff3b524d11743539d50a564fca3bf15e4075d65087",
+     "bytes": 204087,
+     "seconds": 50
+    },
+    {
+     "id": "donemler-mekke-mekke-bugun",
+     "text_sha256": "60945b75b0a370e03b725993a9f50668b556001d3d9617ed83d6e62811e7c159",
+     "url": "donemler/0460eb8b0803830a.mp3",
+     "sha256": "0460eb8b0803830a58587c85ec4cf31dcf8b95f685a4c5f0125a9ee7ed4be1c6",
+     "bytes": 250839,
+     "seconds": 61
+    },
+    {
+     "id": "burasi-safa-merve-1",
+     "text_sha256": "a9931dfd54be017d70e7d2ed021258bdb6f08b7bad0ac0493fda2452bb74d668",
+     "url": "donemler/d7d430ba0383ea8e.mp3",
+     "sha256": "d7d430ba0383ea8e8b140a517e4c0cc0cf611771f33c5c4a6eac5e81c9084b31",
+     "bytes": 34647,
+     "seconds": 7
+    },
+    {
+     "id": "burasi-safa-merve-2",
+     "text_sha256": "addc4e43fcf261d3e0382634739d2b434b86bb463c1620bd08191fea695d95e8",
+     "url": "donemler/526f7502491b1bf1.mp3",
+     "sha256": "526f7502491b1bf14ccc5e425153e15ebd6975dd14a7823c4896fe87ce05a4f0",
+     "bytes": 118935,
+     "seconds": 28
+    },
+    {
+     "id": "burasi-safa-merve-3",
+     "text_sha256": "b7cbfef641aed6a50e6079860e63b2922f27f02ce32ef7006d7aa36312ed8f28",
+     "url": "donemler/92a0a59b7fea042e.mp3",
+     "sha256": "92a0a59b7fea042ee168fc16d66bbed467c1f62c867c82147197d2e74a469f40",
+     "bytes": 66807,
+     "seconds": 15
+    },
+    {
+     "id": "burasi-safa-merve-5",
+     "text_sha256": "f092ed699a76cdec4946b81832474cf0957c61bb0464b111d660a6de108ef93c",
+     "url": "donemler/c5f5efe196544706.mp3",
+     "sha256": "c5f5efe1965447066ec51c80c0a71b1f840d387991877ffb41150203ba116484",
+     "bytes": 47415,
+     "seconds": 10
+    },
+    {
+     "id": "burasi-hira-1",
+     "text_sha256": "d4ea2e76b54857446bc592e3a99f88ff8b27741b8fa8231fcf166585fb1ec1d2",
+     "url": "donemler/b2f09ea3501678f1.mp3",
+     "sha256": "b2f09ea3501678f1b959f04df07e982299cf9c367304c456e583f19400a4ced5",
+     "bytes": 83511,
+     "seconds": 19
+    },
+    {
+     "id": "burasi-hira-2",
+     "text_sha256": "9485f1b9976d2d9f5e0dce7ab86bd05ad2676ef1d8ba73989a3229ed2f44ccb7",
+     "url": "donemler/82a487df970a573d.mp3",
+     "sha256": "82a487df970a573dc50f292920ffbe3f7951db7becfa44ffa156fb533b91d1d5",
+     "bytes": 77943,
+     "seconds": 18
+    },
+    {
+     "id": "burasi-sevr-1",
+     "text_sha256": "ffb51101ceacb0e7798a497d10212b52d77969440d1d50f0055dbfc8b3f365c8",
+     "url": "donemler/d2d893445b83b446.mp3",
+     "sha256": "d2d893445b83b446c88747a9eedd46103b5975beb79f043baf4272e0dbd74371",
+     "bytes": 132951,
+     "seconds": 32
+    },
+    {
+     "id": "burasi-sevr-2",
+     "text_sha256": "13529b5caf36442c07899d7a9f554cf3cc56fe527e0567355e4d68eff7820288",
+     "url": "donemler/caaf38a7ff12b929.mp3",
+     "sha256": "caaf38a7ff12b9298c4ffd6cdfb47cb08b94d08757c3f0972d63dd28401f4cda",
+     "bytes": 84759,
+     "seconds": 20
+    },
+    {
+     "id": "burasi-mevlid-1",
+     "text_sha256": "88e71d72f123c8fcfc339212bc47492d4078d8d476b61909812ef3f20e86c57b",
+     "url": "donemler/c8a03607d2ac7692.mp3",
+     "sha256": "c8a03607d2ac76923dfb4d173749e147d1e60e8e4122853f6d1fb6170ed67693",
+     "bytes": 84951,
+     "seconds": 20
+    },
+    {
+     "id": "burasi-mevlid-2",
+     "text_sha256": "89ff16e116c6e9b67d5001d676b4093348fa62522acff9e47c605069737d5f0b",
+     "url": "donemler/ebf2e013ebd0ec3d.mp3",
+     "sha256": "ebf2e013ebd0ec3d7c172b06dc738682b5983c0f0944a37e77ca6b579329f6c3",
+     "bytes": 39159,
+     "seconds": 8
+    },
+    {
+     "id": "burasi-mevlid-3",
+     "text_sha256": "543e8b4567b7a24eb9930b125d4206b6a9584f5dbb190806c6d2a4882f9c032a",
+     "url": "donemler/8e93999d19872f4b.mp3",
+     "sha256": "8e93999d19872f4b0be2d0d47848303baa605d9949142b2c74686441a741f883",
+     "bytes": 47031,
+     "seconds": 10
+    },
+    {
+     "id": "burasi-mualla-1",
+     "text_sha256": "597c8e549f491ebca4bd24354290c356e4b63ae31f42cb59152e45a41a09249f",
+     "url": "donemler/08169f7b35b580be.mp3",
+     "sha256": "08169f7b35b580be5d86d0cebcef6b9abf166de59ae2c92608a7f3ea82842043",
+     "bytes": 43095,
+     "seconds": 9
+    },
+    {
+     "id": "burasi-mualla-2",
+     "text_sha256": "b13ea65112dfbf2b26358886ab39f339cf60f97160b41a5363dff7e3951dc135",
+     "url": "donemler/9120466925bfaa40.mp3",
+     "sha256": "9120466925bfaa40012b770c249a4f7aa0bb89e03ab458749bc57cbfec285adf",
+     "bytes": 53847,
+     "seconds": 12
+    },
+    {
+     "id": "burasi-mina-1",
+     "text_sha256": "4bf4aa49980266944fd4675332b0dfca245c42e6e7640c3f902b2aef204ad4ae",
+     "url": "donemler/d4c9aa504113f839.mp3",
+     "sha256": "d4c9aa504113f839722979f6a8a4c2d4c12d2bd6b5306032c8c7441a2fbaacb1",
+     "bytes": 47991,
+     "seconds": 10
+    },
+    {
+     "id": "burasi-mina-2",
+     "text_sha256": "bd1c1d3b6adfd21ad2dd3d03c9dc0f768ac9020e75c0d1b23b7626ea3994ed2f",
+     "url": "donemler/b19521a7aecc75bd.mp3",
+     "sha256": "b19521a7aecc75bd6133192406d3e7ed758f1b06f8f0363988ce461d2ea2ee4a",
+     "bytes": 73431,
+     "seconds": 17
+    },
+    {
+     "id": "burasi-mina-3",
+     "text_sha256": "5a853ce485d66f9dd4d454a13adf755254cfbd44f7c54f131ec354c9b75401ce",
+     "url": "donemler/93888b366798ea86.mp3",
+     "sha256": "93888b366798ea868f04651f6f3b298ca6744df1969a35b8f1d4b174873f128f",
+     "bytes": 47607,
+     "seconds": 10
+    },
+    {
+     "id": "burasi-mina-4",
+     "text_sha256": "b4a9f15adade08a5571bbe0acbbe706c73a153d9f39111fbd743a41321b89928",
+     "url": "donemler/b04d4efbe9cb6bc0.mp3",
+     "sha256": "b04d4efbe9cb6bc0b5f80688473de66e1e1371b268429cb6d3191189f587acfa",
+     "bytes": 58071,
+     "seconds": 13
+    },
+    {
+     "id": "burasi-beya-mescidi-1",
+     "text_sha256": "ddae9e53bb871ae521ca56b31fe1bb3426afab00610f842128c6d1ec6e009abc",
+     "url": "donemler/08c043587215d1be.mp3",
+     "sha256": "08c043587215d1be7d51cb07fd5922e36ae1a5f6334f53923d8f3ff4c7a62a38",
+     "bytes": 50775,
+     "seconds": 11
+    },
+    {
+     "id": "burasi-beya-mescidi-2",
+     "text_sha256": "f4235cf7d827bfd062004185536b63972f6cc18cc7c66f3511fbbcdcc51a69bd",
+     "url": "donemler/652cd581e048acca.mp3",
+     "sha256": "652cd581e048acca27eeccc08c40ce14f3054f4b2df35f1e1979662a5886dc19",
+     "bytes": 47415,
+     "seconds": 10
+    },
+    {
+     "id": "burasi-beya-mescidi-3",
+     "text_sha256": "479e5e0604a50f159c1a5e50886f06076bc335c4ff25a595f658dd012e713d0c",
+     "url": "donemler/0470f0e6c4392c4e.mp3",
+     "sha256": "0470f0e6c4392c4e3ed0b664e52b36d8fd2dac2da0d6b9ae537c0b38f6128a44",
+     "bytes": 54903,
+     "seconds": 12
+    },
+    {
+     "id": "burasi-ayni-zubeyde-1",
+     "text_sha256": "2cca7c9002bf6056f965a7826d9803c90ebc2fc928fe86e5c560317f7c55a455",
+     "url": "donemler/7173cad7b78f85ee.mp3",
+     "sha256": "7173cad7b78f85ee4de9a0ad776551230aa2ac1d6351de9a57c2521f79c1f032",
+     "bytes": 99831,
+     "seconds": 23
+    },
+    {
+     "id": "burasi-ayni-zubeyde-3",
+     "text_sha256": "3e1430b58ab59d19e4cd38f7054ae4f223207bad1d3d8fdd884f3037f5c4b195",
+     "url": "donemler/b7a3fa30c3747eb6.mp3",
+     "sha256": "b7a3fa30c3747eb6365b91fdc38637cb50fc586306df28a8bf669da0f3a35b09",
+     "bytes": 41943,
+     "seconds": 9
+    },
+    {
+     "id": "burasi-ayni-zubeyde-4",
+     "text_sha256": "ab6fdf77daf33737fc0ac3e46b175a92587aeb61712c7d9780e5b443822779ee",
+     "url": "donemler/087730f4bc391a4f.mp3",
+     "sha256": "087730f4bc391a4fe79b3aaab3fae3fa15f87d73ece708d9893b584f8dffed86",
+     "bytes": 82647,
+     "seconds": 19
+    },
+    {
+     "id": "burasi-cemerat-1",
+     "text_sha256": "620eb7ccdd210fd82d382657b3958890aea2a29ea90fa20c980c3f7bd44924e7",
+     "url": "donemler/4ef61651273a642b.mp3",
+     "sha256": "4ef61651273a642ba699b98d99b773ba4aaf5c4d898f446dc3791ba4343db4e9",
+     "bytes": 93015,
+     "seconds": 22
+    },
+    {
+     "id": "burasi-cemerat-2",
+     "text_sha256": "c6c09a86f31c7334f4d40e76114322a864e3089e270ce83353a6c08d5c6777e6",
+     "url": "donemler/a502f8f3e26c93f6.mp3",
+     "sha256": "a502f8f3e26c93f60f1731890059be13a12a43a972ba53b1c56d9e084eb3a4c0",
+     "bytes": 67671,
+     "seconds": 15
+    },
+    {
+     "id": "burasi-tenim-1",
+     "text_sha256": "baee0faa0929ec274da554207901ba21ece49b2256edfa6f28e25b6d93abd0b2",
+     "url": "donemler/928e20d625620f71.mp3",
+     "sha256": "928e20d625620f71770cad065d47a49ddeb852bdbd22cbf1653cb0e94121f446",
+     "bytes": 49143,
+     "seconds": 11
+    },
+    {
+     "id": "burasi-tenim-3",
+     "text_sha256": "2c6430312b1e67eda375f12c9ea96e539d58bb6b5242c948946576a1e0b82345",
+     "url": "donemler/7b2cb956f7668fb1.mp3",
+     "sha256": "7b2cb956f7668fb101f42b2aa065afb0a8a81e0ba14e50beece079b88681d3d2",
+     "bytes": 32055,
+     "seconds": 7
+    },
+    {
+     "id": "burasi-tenim-4",
+     "text_sha256": "045484fd9ca93568c4b17c8fd53db74fe495cc9a638406c6a5606533dbb34efa",
+     "url": "donemler/43108a90c36e8c24.mp3",
+     "sha256": "43108a90c36e8c24cdccf56a11639c9921a51e9fd8fe5d3052a79d73d4302011",
+     "bytes": 94263,
+     "seconds": 22
+    },
+    {
+     "id": "burasi-hudeybiye-1",
+     "text_sha256": "9e4dfdcdcc01981d20b44b42b0bb10f5055e1a6669a30564e6974b6ee5cd7bdf",
+     "url": "donemler/29ad15c5b89e9ec3.mp3",
+     "sha256": "29ad15c5b89e9ec37d40da76aa315d4c8db8dbe8d6e925ae8906216f8b7215b0",
+     "bytes": 129015,
+     "seconds": 31
+    },
+    {
+     "id": "burasi-hudeybiye-2",
+     "text_sha256": "9462d0c08e53a0b377fb81dc5958c45a4686342448c5ae1d46bffdd32353677a",
+     "url": "donemler/6550d72ca1c8e94b.mp3",
+     "sha256": "6550d72ca1c8e94bfeaba0eec1b2bbb7b0752c4ef97cafc0d18411f282b6e560",
+     "bytes": 74871,
+     "seconds": 17
+    },
+    {
+     "id": "burasi-cirane-1",
+     "text_sha256": "93edc05ea9a59d2f0dc37537a7a3110ae0dd81bcff793e896246544896000e11",
+     "url": "donemler/49d5de70134485e8.mp3",
+     "sha256": "49d5de70134485e8a92003e5d1a4630f27dd00a8f31b2596f88cd1ed7b36c804",
+     "bytes": 122679,
+     "seconds": 29
+    },
+    {
+     "id": "burasi-cirane-2",
+     "text_sha256": "e570d5d35a9d0e81667a0ad589d44c6b3070b9448bf84b946ec77cde306e5942",
+     "url": "donemler/02511785bd6247e1.mp3",
+     "sha256": "02511785bd6247e14e2dfab4203b0600edabeee21310eb78509d82b5a182d8be",
+     "bytes": 71607,
+     "seconds": 16
+    },
+    {
+     "id": "burasi-cirane-3",
+     "text_sha256": "55b9382869c21da3e0ac550b5719bfe1b33f3137bfc39a06176845a2cdb9e7dc",
+     "url": "donemler/1c256254ef5c41e3.mp3",
+     "sha256": "1c256254ef5c41e3053696103b21c2c268a7244aaef9fde3d4b5f9a4442559fe",
+     "bytes": 61815,
+     "seconds": 14
     }
    ]
   }
