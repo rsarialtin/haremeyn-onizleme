@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "20261227121545",
+ "version": "20261227125837",
  "lang": "tr",
  "sections": [
   {
@@ -3540,6 +3540,127 @@
      "sha256": "1c256254ef5c41e3053696103b21c2c268a7244aaef9fde3d4b5f9a4442559fe",
      "bytes": 61815,
      "seconds": 14
+    }
+   ]
+  },
+  {
+   "id": "hicret",
+   "title": "Hicret Yolu",
+   "total_texts": 14,
+   "bytes": 2564130,
+   "seconds": 621,
+   "files": [
+    {
+     "id": "hicret-ev",
+     "text_sha256": "4a1ecbae28768eec4f8800ca185283eef6c15b37df5c277134095022d5c8b089",
+     "url": "hicret/1c9356a590609665.mp3",
+     "sha256": "1c9356a590609665505217ed098e5349c18c43edacf699c98a408d7e1fc1df10",
+     "bytes": 260151,
+     "seconds": 64
+    },
+    {
+     "id": "hicret-sevr",
+     "text_sha256": "fd359eaa71004da3d337e07786821b66f096e02c97d6ab5ad4a999121f6e7b96",
+     "url": "hicret/3ae2b0be587ffef6.mp3",
+     "sha256": "3ae2b0be587ffef6e9c954a47c3f6068e99cbaa201c19068350c1d1a3fb548e7",
+     "bytes": 290199,
+     "seconds": 71
+    },
+    {
+     "id": "hicret-kaya",
+     "text_sha256": "0bc0d43d5a41a13ad7c662ec30acbd0377f0c0898a5ed746b1eab8f9baa68e50",
+     "url": "hicret/75744d64c12632b3.mp3",
+     "sha256": "75744d64c12632b3b8ba9f43d2ab14873e276fa519b9046042bb3ef32de5953c",
+     "bytes": 205623,
+     "seconds": 50
+    },
+    {
+     "id": "hicret-usfan",
+     "text_sha256": "a368f3100afbfa3348715df987802503004aee0d1b09fc03a5ae52df0e46d40b",
+     "url": "hicret/70fddcb3932d0e8c.mp3",
+     "sha256": "70fddcb3932d0e8c5f2baf4e64c6b891610ac7cdd227fa68bfbb786a7937b6b5",
+     "bytes": 133239,
+     "seconds": 32
+    },
+    {
+     "id": "hicret-ummumabed",
+     "text_sha256": "168a5bd1fcbba3b3cd538b14dba61de1bcb0d26f6ef00fe5d247d700f613c8a8",
+     "url": "hicret/685c843ba83fa34f.mp3",
+     "sha256": "685c843ba83fa34ff4a9737d8f350f309ca51e3a5b1ecb7313b5e6b7943c5dd6",
+     "bytes": 215511,
+     "seconds": 52
+    },
+    {
+     "id": "hicret-suraka",
+     "text_sha256": "be1a7df7eb2f4d6deb5c64303e25b2beb94722976aecedb218aa7d2555970cf5",
+     "url": "hicret/8a7055236d58b6c6.mp3",
+     "sha256": "8a7055236d58b6c6dd378003db29b12d8b8bfb8cb35d5782f3d4c24a4a8a4182",
+     "bytes": 221271,
+     "seconds": 54
+    },
+    {
+     "id": "hicret-cuhfe",
+     "text_sha256": "07ded9e99542e6ff554de55d7ed428e2815d9089c2ae0ac274d5bf32604a9bc1",
+     "url": "hicret/d4046ddc05c55d22.mp3",
+     "sha256": "d4046ddc05c55d223307559db8fc976623f9f47c712dac0d25268b1d5c458702",
+     "bytes": 130551,
+     "seconds": 31
+    },
+    {
+     "id": "hicret-mere",
+     "text_sha256": "7c85285e7d9aee5e4ab2e444491f7c0202e9d74c18eeb2cf2228ecdbb439b88b",
+     "url": "hicret/a1c51a7560e8cc28.mp3",
+     "sha256": "a1c51a7560e8cc28dd400d51d037da081298505d9c346c5a53380870ceca3b05",
+     "bytes": 130647,
+     "seconds": 31
+    },
+    {
+     "id": "hicret-likf",
+     "text_sha256": "fbc4ab8ac61eb2a3b6ed0a534ea6700d523d5512a97206570acd54c6786ea7e8",
+     "url": "hicret/86685636350e07b3.mp3",
+     "sha256": "86685636350e07b36074c7717f8e907fa417c98ce5192c07289e144c7b3db166",
+     "bytes": 140055,
+     "seconds": 34
+    },
+    {
+     "id": "hicret-arc",
+     "text_sha256": "9faf323fd095404bbdac82b541fb44e61fb142ed445ffbfc41714cbad96d79ac",
+     "url": "hicret/6bb88fe950984859.mp3",
+     "sha256": "6bb88fe950984859b967f87f31ea5754024a032f9dfb07ff43b19898993ea7e7",
+     "bytes": 168471,
+     "seconds": 41
+    },
+    {
+     "id": "hicret-rim",
+     "text_sha256": "dc2cb7ac54a10453f190ab1115b000df7754a64d23d11d806fe6b60b08fa99af",
+     "url": "hicret/6d45554355d02a39.mp3",
+     "sha256": "6d45554355d02a3917dc93bd8376ed23ffaffccd1e40234910d63e22f9f24517",
+     "bytes": 86103,
+     "seconds": 20
+    },
+    {
+     "id": "hicret-cescase",
+     "text_sha256": "c167173187cf37c9f9631399feb030ab0a9de1d094de5a95b6853e60e98bf330",
+     "url": "hicret/f476aa8b1c70ab10.mp3",
+     "sha256": "f476aa8b1c70ab1030826b604bfb384b28bf0beeb62a84ba7a43cb7571e1af47",
+     "bytes": 134871,
+     "seconds": 32
+    },
+    {
+     "id": "hicret-kuba",
+     "text_sha256": "1896c31975d85a6841652570646c0bd16c0d745e4eb089e33456e38f96ec226a",
+     "url": "hicret/67d5e2fc1962739b.mp3",
+     "sha256": "67d5e2fc1962739be769cb3e779e331d07e914b9975797132acf354ef9c424f3",
+     "bytes": 265815,
+     "seconds": 65
+    },
+    {
+     "id": "hicret-medine",
+     "text_sha256": "dec8e71e3b6b9a0a9b1cda4ff3bb354383e355c43aca1057f768b9c9a4f5ec05",
+     "url": "hicret/e3195ffb5ad6cd65.mp3",
+     "sha256": "e3195ffb5ad6cd65b5548d8b03dcff1b96cfb0d4202c6a28e2e99f6c84a082d4",
+     "bytes": 181623,
+     "seconds": 44
     }
    ]
   }
