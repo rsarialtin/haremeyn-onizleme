@@ -6,3 +6,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Content-Security-Policy: script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'
+https://:proje.pages.dev/*
+  X-Robots-Tag: noindex
+https://:surum.:proje.pages.dev/*
+  X-Robots-Tag: noindex

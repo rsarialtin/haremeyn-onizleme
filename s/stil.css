@@ -259,6 +259,7 @@ details.kaynaklar li:first-child{border:0}
 @media(max-width:600px){.kapilar>li:last-child:nth-child(3){grid-column:1/-1}}
 
 /* az bilinenler, cümleler, isimler */
+.komsu{padding-block:8px 48px}.komsu h2{font-size:1.25rem}
 .cumleler li{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;align-items:center;border-top:1px solid var(--cizgi);padding:16px 0}.cumleler p{margin:0;font-size:1.15rem}.cumleler p[lang=ar]{font:600 1.7rem/1.9 Naskh,serif;color:var(--koyu)}
 .isimler{columns:3;column-gap:48px;padding:0;list-style:none;counter-reset:n}.isimler li{counter-increment:n;display:grid;grid-template-columns:2.2rem 1fr auto;gap:2px 12px;align-items:baseline;border-top:1px solid var(--cizgi);padding:9px 0;break-inside:avoid}.isimler li::before{content:counter(n);font:.85rem var(--arayuz);color:var(--soluk)}.isimler span[lang=ar]{font:1.1rem/1.7 Naskh,serif;max-width:9rem}.isimler small{grid-column:2/-1;font-family:var(--arayuz);color:var(--soluk)}.isimler b{font:700 .8rem var(--arayuz)}.sehit{color:var(--yesil)}.iht{color:var(--kiremit)}
 @media(max-width:1000px){.isimler{columns:2}}@media(max-width:680px){.isimler{columns:1}.cumleler li{grid-template-columns:1fr}}
